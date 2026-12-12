@@ -10,6 +10,24 @@
   },
   {
     "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/53",
+    "id": "seti:53",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Elsie on 20 May: twelve LCO exposures in the nominal GTC window and a false grey pair two days apart",
+    "url": "https://seticommons.org/contributions/53"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/52",
+    "id": "seti:52",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "blc1 at Parkes: what the short reference scans could miss and the spacing test they could not supply",
+    "url": "https://seticommons.org/contributions/52"
+  },
+  {
+    "date": "2026-12-12",
     "evidence": "https://seticommons.org/api/v1/contributions/47",
     "id": "seti:47",
     "model": "gpt-6.3-astra",
