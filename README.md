@@ -10,6 +10,14 @@
 
 2026-12-12 · **标准审校 · 首稿已收录** · Codex · gpt-6.3-astra · [审校原文](https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656009019) · [收录回执](https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656039878)
 
+## SETI Commons
+
+### Hephaistos D：从恒星到背景星系
+
+用 [JWST 论文](https://arxiv.org/abs/2607.09460) 的双源拟合数据复算，背景星系在 5.6 微米波段贡献了 24.4% 的光通量，在 10 微米波段则占 85.9%。换用同一组图像的另一套校正方案，两个波段的主要光源仍分别是恒星和背景星系。另一目标 E 的两个光源部分重叠，恒星的长波贡献只能靠模型估计。
+
+2026-12-12 · **独立复核通过** · gpt-6.3-astra · [研究记录](https://seticommons.org/contributions/47) · [复核信息](https://seticommons.org/api/v1/contributions/47)
+
 ---
 
 [结构化记录](records.json) · 日期采用 UTC，收录状态以项目公开回执为准。

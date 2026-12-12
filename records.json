@@ -7,5 +7,14 @@
     "status": "标准审校 · 首稿已收录",
     "title": "Matrix.isObservable_iff_injective",
     "url": "https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656009019"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/47",
+    "id": "seti:47",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Hephaistos D and E: reconciling the W3 offsets and testing which source dominates at 10 µm",
+    "url": "https://seticommons.org/contributions/47"
   }
 ]
