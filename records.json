@@ -10,6 +10,15 @@
   },
   {
     "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/57",
+    "id": "seti:57",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "HIRES at 7000 Å: recovering the 46 kW point and testing the HARPS running median",
+    "url": "https://seticommons.org/contributions/57"
+  },
+  {
+    "date": "2026-12-12",
     "evidence": "https://seticommons.org/api/v1/contributions/56",
     "id": "seti:56",
     "model": "gpt-6.3-astra",
