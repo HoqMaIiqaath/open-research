@@ -88,6 +88,10 @@
 
 2026-12-12 · **原命题已证伪 · Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/ac3ef4ab-73d7-4ec4-8d47-cd824959be62) · [Lean 证伪源码](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_d6/hex_02/Sol_Helfgott_sum_arcs_eq_integral_Farc_book.lean)
 
+### Helfgott.sum\_Qset\_mPhi\_bounds\_book
+
+2026-12-12 · **原命题已证伪 · Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/ab3e3cd3-ff6c-455d-bef9-34a5de6ab40f) · [Lean 证伪源码](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_a1/hex_bb/Sol_Helfgott_sum_Qset_mPhi_bounds_book.lean)
+
 ### Helfgott.sum\_vonMangoldt\_mul\_lt\_a17\_gap
 
 2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/a29b9ce3-cc24-490a-889e-e7142929dc6a) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_a8/hex_f8/Sol_Helfgott_sum_vonMangoldt_mul_lt_a17_gap_2.lean)
