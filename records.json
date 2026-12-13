@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-13",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59024#issuecomment-7668061506",
+    "id": "tau-pr:59024",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: characterize controllability by the finite-time Gramian",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59024"
+  },
+  {
     "date": "2026-12-12",
     "evidence": "https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656039878",
     "id": "tau:7d1787d40acd751d",
