@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59070#issuecomment-7675004267",
+    "id": "tau-pr:59070",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(Analysis/Fourier/ZMod): realize prescribed time and frequency supports at prime length",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59070"
+  },
+  {
+    "date": "2026-12-13",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59036#issuecomment-7668066868",
     "id": "tau-pr:59036",
     "model": "AI 辅助",

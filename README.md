@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(Analysis/Fourier/ZMod): realize prescribed time and frequency supports at prime length
+
+2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59070) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59070#issuecomment-7675004267)
+
 ### feat: characterize continuous-time steering by the reachable subspace
 
 2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59036) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59036#issuecomment-7668066868)
