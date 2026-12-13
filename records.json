@@ -18,6 +18,33 @@
     "url": "https://github.com/TauCetiProject/TauCeti/pull/59024"
   },
   {
+    "date": "2026-12-13",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_71/hex_2d/Sol_SymmetricPSM1041_ORLowerBound_Supplement_mod_alphabet_lower_bound.lean",
+    "id": "prove:fd788efc-4f09-4421-8013-8acba067908a",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "SymmetricPSM1041.ORLowerBound.Supplement.mod_alphabet_lower_bound",
+    "url": "https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a"
+  },
+  {
+    "date": "2026-12-13",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_69/hex_53/Sol_SymmetricPSM1041_ORLowerBound_Supplement_maj_alphabet_lower_bound.lean",
+    "id": "prove:e31f0eaf-3adf-4dbb-a8db-4881b23aea80",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "SymmetricPSM1041.ORLowerBound.Supplement.maj_alphabet_lower_bound",
+    "url": "https://prove2.me/submissions/e31f0eaf-3adf-4dbb-a8db-4881b23aea80"
+  },
+  {
+    "date": "2026-12-13",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_32/hex_ca/Sol_SymmetricPSM1041_ORLowerBound_Supplement_emaj_alphabet_lower_bound.lean",
+    "id": "prove:b23930ac-eea6-452c-b019-00d4c9650844",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "SymmetricPSM1041.ORLowerBound.Supplement.emaj_alphabet_lower_bound",
+    "url": "https://prove2.me/submissions/b23930ac-eea6-452c-b019-00d4c9650844"
+  },
+  {
     "date": "2026-12-12",
     "evidence": "https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656039878",
     "id": "tau:7d1787d40acd751d",
@@ -88,5 +115,158 @@
     "status": "独立复核通过",
     "title": "Hephaistos D and E: reconciling the W3 offsets and testing which source dominates at 10 µm",
     "url": "https://seticommons.org/contributions/47"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_e9/hex_b2/Sol_LL_S106SplitDecomp93_bracket_A9_upper.lean",
+    "id": "prove:e73ac20f-ccfc-4519-ae73-7f122f5510f1",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "LL_S106SplitDecomp93.bracket_A9_upper",
+    "url": "https://prove2.me/submissions/e73ac20f-ccfc-4519-ae73-7f122f5510f1"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_aa/hex_94/Sol_Helfgott_Farc_eq_book.lean",
+    "id": "prove:b9bc3439-6af8-435c-b6bf-d92d9ed7a672",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.Farc_eq_book",
+    "url": "https://prove2.me/submissions/b9bc3439-6af8-435c-b6bf-d92d9ed7a672"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_35/hex_1c/Sol_Helfgott_mertens_large_cert_gap.lean",
+    "id": "prove:b7bb5ad4-b315-44de-8c42-83e72758b0e1",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.mertens_large_cert_gap",
+    "url": "https://prove2.me/submissions/b7bb5ad4-b315-44de-8c42-83e72758b0e1"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_7d/hex_77/Sol_Helfgott_arc_integral_eq_interval_book.lean",
+    "id": "prove:b750d763-f065-45b8-a26b-f39d4a23e312",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.arc_integral_eq_interval_book",
+    "url": "https://prove2.me/submissions/b750d763-f065-45b8-a26b-f39d4a23e312"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_85/hex_61/Sol_LL_S106SplitDecomp93_bracket_A6_lower.lean",
+    "id": "prove:afa51268-f50c-40f6-9191-9237506329aa",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "LL_S106SplitDecomp93.bracket_A6_lower",
+    "url": "https://prove2.me/submissions/afa51268-f50c-40f6-9191-9237506329aa"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_a8/hex_f8/Sol_Helfgott_sum_vonMangoldt_mul_lt_a17_gap_2.lean",
+    "id": "prove:a29b9ce3-cc24-490a-889e-e7142929dc6a",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.sum_vonMangoldt_mul_lt_a17_gap",
+    "url": "https://prove2.me/submissions/a29b9ce3-cc24-490a-889e-e7142929dc6a"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_d2/hex_9d/Sol_Helfgott_Farc_pointwise_le_book.lean",
+    "id": "prove:96772cce-2cf0-4d94-a39b-54e671a614a5",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.Farc_pointwise_le_book",
+    "url": "https://prove2.me/submissions/96772cce-2cf0-4d94-a39b-54e671a614a5"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_cb/hex_d8/Sol_Helfgott_integral_majorArcs_le_book_v4.lean",
+    "id": "prove:9535ffa0-6c06-410f-8c0a-895355756e55",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.integral_majorArcs_le_book_v4",
+    "url": "https://prove2.me/submissions/9535ffa0-6c06-410f-8c0a-895355756e55"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_6e/hex_43/Sol_Helfgott_sum_vonMangoldt_le_a14_gap_2.lean",
+    "id": "prove:92714c08-b3c0-445c-a0ce-e8652d928a25",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.sum_vonMangoldt_le_a14_gap",
+    "url": "https://prove2.me/submissions/92714c08-b3c0-445c-a0ce-e8652d928a25"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_e1/hex_79/Sol_TaoFivePrimes_theorem51_unit_numerator_bound_3.lean",
+    "id": "prove:69b4a74d-cc8b-4eb1-b022-28716dc85374",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "TaoFivePrimes.theorem51_unit_numerator_bound",
+    "url": "https://prove2.me/submissions/69b4a74d-cc8b-4eb1-b022-28716dc85374"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_b6/hex_8f/Sol_Helfgott_I_J_XX_book.lean",
+    "id": "prove:61f1e3e1-2505-4e8a-940b-8f52a7494545",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.I_J_XX_book",
+    "url": "https://prove2.me/submissions/61f1e3e1-2505-4e8a-940b-8f52a7494545"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_55/hex_02/Sol_Helfgott_sum_weighted_mu_sq_div_totient_book.lean",
+    "id": "prove:5ef51def-6f03-43d1-91a7-5a181a378e0f",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.sum_weighted_mu_sq_div_totient_book",
+    "url": "https://prove2.me/submissions/5ef51def-6f03-43d1-91a7-5a181a378e0f"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_e0/hex_08/Sol_Helfgott_large_sieve_weighted_book.lean",
+    "id": "prove:548fad74-140a-4e9e-93ec-34fff37e07e3",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.large_sieve_weighted_book",
+    "url": "https://prove2.me/submissions/548fad74-140a-4e9e-93ec-34fff37e07e3"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_7f/hex_f3/Sol_SymmetricPSM1041_ORLowerBound_Supplement_small_primes.lean",
+    "id": "prove:38dc7463-851f-4eba-a791-71b0abb95760",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "SymmetricPSM1041.ORLowerBound.Supplement.small_primes",
+    "url": "https://prove2.me/submissions/38dc7463-851f-4eba-a791-71b0abb95760"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_79/hex_2f/Sol_LL_S106SplitDecomp93_bracket_A7_lower.lean",
+    "id": "prove:267015dc-a38f-409b-a2ad-20803fdb602c",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "LL_S106SplitDecomp93.bracket_A7_lower",
+    "url": "https://prove2.me/submissions/267015dc-a38f-409b-a2ad-20803fdb602c"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_52/hex_e5/Sol_Helfgott_sum_log_sq_primes_le_book.lean",
+    "id": "prove:0c7bdf59-baba-41e3-ba94-6ea158d569bf",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.sum_log_sq_primes_le_book",
+    "url": "https://prove2.me/submissions/0c7bdf59-baba-41e3-ba94-6ea158d569bf"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_41/hex_27/Sol_Helfgott_T2_le_small_book.lean",
+    "id": "prove:0879c0c4-3f4d-49e4-809e-6c2bdc31e890",
+    "model": "AI 辅助",
+    "status": "Lean 已核验",
+    "title": "Helfgott.T2_le_small_book",
+    "url": "https://prove2.me/submissions/0879c0c4-3f4d-49e4-809e-6c2bdc31e890"
   }
 ]

@@ -50,6 +50,88 @@
 
 2026-12-12 · **独立复核通过** · gpt-6.3-astra · [研究记录](https://seticommons.org/contributions/47) · [复核信息](https://seticommons.org/api/v1/contributions/47)
 
+## Prove2Me
+
+### SymmetricPSM1041.ORLowerBound.Supplement.mod\_alphabet\_lower\_bound
+
+2026-12-13 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_71/hex_2d/Sol_SymmetricPSM1041_ORLowerBound_Supplement_mod_alphabet_lower_bound.lean)
+
+### SymmetricPSM1041.ORLowerBound.Supplement.maj\_alphabet\_lower\_bound
+
+2026-12-13 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/e31f0eaf-3adf-4dbb-a8db-4881b23aea80) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_69/hex_53/Sol_SymmetricPSM1041_ORLowerBound_Supplement_maj_alphabet_lower_bound.lean)
+
+### SymmetricPSM1041.ORLowerBound.Supplement.emaj\_alphabet\_lower\_bound
+
+2026-12-13 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/b23930ac-eea6-452c-b019-00d4c9650844) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_32/hex_ca/Sol_SymmetricPSM1041_ORLowerBound_Supplement_emaj_alphabet_lower_bound.lean)
+
+### LL\_S106SplitDecomp93.bracket\_A9\_upper
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/e73ac20f-ccfc-4519-ae73-7f122f5510f1) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_e9/hex_b2/Sol_LL_S106SplitDecomp93_bracket_A9_upper.lean)
+
+### Helfgott.Farc\_eq\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/b9bc3439-6af8-435c-b6bf-d92d9ed7a672) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_aa/hex_94/Sol_Helfgott_Farc_eq_book.lean)
+
+### Helfgott.mertens\_large\_cert\_gap
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/b7bb5ad4-b315-44de-8c42-83e72758b0e1) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_35/hex_1c/Sol_Helfgott_mertens_large_cert_gap.lean)
+
+### Helfgott.arc\_integral\_eq\_interval\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/b750d763-f065-45b8-a26b-f39d4a23e312) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_7d/hex_77/Sol_Helfgott_arc_integral_eq_interval_book.lean)
+
+### LL\_S106SplitDecomp93.bracket\_A6\_lower
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/afa51268-f50c-40f6-9191-9237506329aa) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_85/hex_61/Sol_LL_S106SplitDecomp93_bracket_A6_lower.lean)
+
+### Helfgott.sum\_vonMangoldt\_mul\_lt\_a17\_gap
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/a29b9ce3-cc24-490a-889e-e7142929dc6a) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_a8/hex_f8/Sol_Helfgott_sum_vonMangoldt_mul_lt_a17_gap_2.lean)
+
+### Helfgott.Farc\_pointwise\_le\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/96772cce-2cf0-4d94-a39b-54e671a614a5) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_d2/hex_9d/Sol_Helfgott_Farc_pointwise_le_book.lean)
+
+### Helfgott.integral\_majorArcs\_le\_book\_v4
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/9535ffa0-6c06-410f-8c0a-895355756e55) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_cb/hex_d8/Sol_Helfgott_integral_majorArcs_le_book_v4.lean)
+
+### Helfgott.sum\_vonMangoldt\_le\_a14\_gap
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/92714c08-b3c0-445c-a0ce-e8652d928a25) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_6e/hex_43/Sol_Helfgott_sum_vonMangoldt_le_a14_gap_2.lean)
+
+### TaoFivePrimes.theorem51\_unit\_numerator\_bound
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/69b4a74d-cc8b-4eb1-b022-28716dc85374) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_e1/hex_79/Sol_TaoFivePrimes_theorem51_unit_numerator_bound_3.lean)
+
+### Helfgott.I\_J\_XX\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/61f1e3e1-2505-4e8a-940b-8f52a7494545) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_b6/hex_8f/Sol_Helfgott_I_J_XX_book.lean)
+
+### Helfgott.sum\_weighted\_mu\_sq\_div\_totient\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/5ef51def-6f03-43d1-91a7-5a181a378e0f) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_55/hex_02/Sol_Helfgott_sum_weighted_mu_sq_div_totient_book.lean)
+
+### Helfgott.large\_sieve\_weighted\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/548fad74-140a-4e9e-93ec-34fff37e07e3) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_e0/hex_08/Sol_Helfgott_large_sieve_weighted_book.lean)
+
+### SymmetricPSM1041.ORLowerBound.Supplement.small\_primes
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/38dc7463-851f-4eba-a791-71b0abb95760) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_7f/hex_f3/Sol_SymmetricPSM1041_ORLowerBound_Supplement_small_primes.lean)
+
+### LL\_S106SplitDecomp93.bracket\_A7\_lower
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/267015dc-a38f-409b-a2ad-20803fdb602c) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_79/hex_2f/Sol_LL_S106SplitDecomp93_bracket_A7_lower.lean)
+
+### Helfgott.sum\_log\_sq\_primes\_le\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/0c7bdf59-baba-41e3-ba94-6ea158d569bf) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_52/hex_e5/Sol_Helfgott_sum_log_sq_primes_le_book.lean)
+
+### Helfgott.T2\_le\_small\_book
+
+2026-12-12 · **Lean 已核验** · AI 辅助 · [提交记录](https://prove2.me/submissions/0879c0c4-3f4d-49e4-809e-6c2bdc31e890) · [Lean 证明](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_41/hex_27/Sol_Helfgott_T2_le_small_book.lean)
+
 ---
 
 [结构化记录](records.json) · 日期采用 UTC，收录状态以项目公开回执为准。
