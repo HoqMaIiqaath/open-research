@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-13",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59036#issuecomment-7668066868",
+    "id": "tau-pr:59036",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: characterize continuous-time steering by the reachable subspace",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59036"
+  },
+  {
+    "date": "2026-12-13",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59024#issuecomment-7668061506",
     "id": "tau-pr:59024",
     "model": "AI 辅助",

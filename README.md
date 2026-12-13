@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat: characterize continuous-time steering by the reachable subspace
+
+2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59036) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59036#issuecomment-7668066868)
+
 ### feat: characterize controllability by the finite-time Gramian
 
 2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59024) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59024#issuecomment-7668061506)
