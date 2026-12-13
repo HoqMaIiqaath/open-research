@@ -37,6 +37,15 @@
   },
   {
     "date": "2026-12-13",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59012#issuecomment-7682462104",
+    "id": "tau-pr:59012",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: characterize Hurwitz stability by decay of the matrix exponential",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59012"
+  },
+  {
+    "date": "2026-12-13",
     "evidence": "https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_71/hex_2d/Sol_SymmetricPSM1041_ORLowerBound_Supplement_mod_alphabet_lower_bound.lean",
     "id": "prove:fd788efc-4f09-4421-8013-8acba067908a",
     "model": "AI 辅助",
