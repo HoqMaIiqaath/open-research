@@ -8,6 +8,10 @@
 
 2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59036) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59036#issuecomment-7668066868)
 
+### feat: prove multi-input pole placement over any field
+
+2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59028) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59028#issuecomment-7674936032)
+
 ### feat: characterize controllability by the finite-time Gramian
 
 2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59024) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59024#issuecomment-7668061506)

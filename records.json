@@ -10,6 +10,15 @@
   },
   {
     "date": "2026-12-13",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59028#issuecomment-7674936032",
+    "id": "tau-pr:59028",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: prove multi-input pole placement over any field",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59028"
+  },
+  {
+    "date": "2026-12-13",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59024#issuecomment-7668061506",
     "id": "tau-pr:59024",
     "model": "AI 辅助",
