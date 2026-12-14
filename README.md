@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(Analysis/Matrix): bound the transfer error of balanced truncation
+
+2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59129) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59129#issuecomment-7688303046)
+
 ### feat(Analysis/Matrix/Control): match transfer moments by Krylov projection
 
 2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59073) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59073#issuecomment-7686462946)

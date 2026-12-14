@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-14",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59129#issuecomment-7688303046",
+    "id": "tau-pr:59129",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(Analysis/Matrix): bound the transfer error of balanced truncation",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59129"
+  },
+  {
+    "date": "2026-12-14",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59073#issuecomment-7686462946",
     "id": "tau-pr:59073",
     "model": "AI 辅助",
