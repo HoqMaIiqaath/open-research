@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat: solve the Stein equation for Schur stable real matrices
+
+2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59021) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59021#issuecomment-7683271693)
+
 ### feat(Analysis/Fourier/ZMod): realize prescribed time and frequency supports at prime length
 
 2026-12-13 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59070) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59070#issuecomment-7675004267)
