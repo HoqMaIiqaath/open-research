@@ -28,6 +28,15 @@
   },
   {
     "date": "2026-12-14",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59046#issuecomment-7700269088",
+    "id": "tau-pr:59046",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(LinearAlgebra/Matrix/Control): characterize convergence of Riccati iteration by finite cost",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59046"
+  },
+  {
+    "date": "2026-12-14",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59021#issuecomment-7683271693",
     "id": "tau-pr:59021",
     "model": "AI 辅助",

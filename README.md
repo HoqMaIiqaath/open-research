@@ -16,6 +16,10 @@
 
 2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59063) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59063#issuecomment-7685038897)
 
+### feat(LinearAlgebra/Matrix/Control): characterize convergence of Riccati iteration by finite cost
+
+2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59046) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59046#issuecomment-7700269088)
+
 ### feat: solve the Stein equation for Schur stable real matrices
 
 2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59021) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59021#issuecomment-7683271693)
