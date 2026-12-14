@@ -16,6 +16,10 @@
 
 2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59063) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59063#issuecomment-7685038897)
 
+### feat(Analysis/Matrix/Control): match frequency and parameter derivatives under projection
+
+2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59059) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59059#issuecomment-7700275680)
+
 ### feat(LinearAlgebra/Matrix/Control): characterize convergence of Riccati iteration by finite cost
 
 2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59046) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59046#issuecomment-7700269088)
