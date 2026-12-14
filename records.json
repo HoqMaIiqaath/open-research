@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-14",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59073#issuecomment-7686462946",
+    "id": "tau-pr:59073",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(Analysis/Matrix/Control): match transfer moments by Krylov projection",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59073"
+  },
+  {
+    "date": "2026-12-14",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59063#issuecomment-7685038897",
     "id": "tau-pr:59063",
     "model": "AI 辅助",

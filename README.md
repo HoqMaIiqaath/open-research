@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(Analysis/Matrix/Control): match transfer moments by Krylov projection
+
+2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59073) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59073#issuecomment-7686462946)
+
 ### feat(Analysis/Matrix/Control): prove square-root balanced truncation
 
 2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59063) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59063#issuecomment-7685038897)
