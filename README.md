@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(Analysis/Matrix): prove stability and minimality of balanced truncation
+
+2026-12-15 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59108) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59108#issuecomment-7744483575)
+
 ### feat(Analysis/Matrix): bound the transfer error of balanced truncation
 
 2026-12-14 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59129) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59129#issuecomment-7688303046)
