@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-17",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59139#issuecomment-7803669720",
+    "id": "tau-pr:59139",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(Analysis/Matrix): prove regulator stability and Riccati convergence from every start",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59139"
+  },
+  {
+    "date": "2026-12-17",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59087#issuecomment-7800625385",
     "id": "tau-pr:59087",
     "model": "AI 辅助",

@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(Analysis/Matrix): prove regulator stability and Riccati convergence from every start
+
+2026-12-17 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59139) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59139#issuecomment-7803669720)
+
 ### feat(Analysis/Fourier): prove band-limited sampling and reconstruction
 
 2026-12-17 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59087) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59087#issuecomment-7800625385)
