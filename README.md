@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(Analysis/Fourier): prove band-limited sampling and reconstruction
+
+2026-12-17 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59087) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59087#issuecomment-7800625385)
+
 ### feat(Analysis/Matrix): prove stability and minimality of balanced truncation
 
 2026-12-15 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59108) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59108#issuecomment-7744483575)

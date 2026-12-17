@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-17",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59087#issuecomment-7800625385",
+    "id": "tau-pr:59087",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(Analysis/Fourier): prove band-limited sampling and reconstruction",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59087"
+  },
+  {
     "date": "2026-12-15",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59108#issuecomment-7744483575",
     "id": "tau-pr:59108",
