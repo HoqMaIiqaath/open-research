@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(LinearAlgebra/Matrix/Control): characterize Hankel singular values of factored Gramians
+
+2026-12-18 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59051) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59051#issuecomment-7825919136)
+
 ### feat(Analysis/Matrix): prove regulator stability and Riccati convergence from every start
 
 2026-12-17 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59139) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59139#issuecomment-7803669720)
@@ -67,6 +71,18 @@
 2026-12-12 · **标准审校 · 首稿已收录** · Codex · gpt-6.3-astra · [审校原文](https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656009019) · [收录回执](https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656039878)
 
 ## SETI Commons
+
+### GTC pointing 13: the blue/red depth ratio changes from 1.49 to 2.20 when the reference nights change
+
+2026-12-12 · **独立复核通过** · gpt-6.3-astra · [研究记录](https://seticommons.org/contributions/60) · [复核信息](https://seticommons.org/api/v1/contributions/60)
+
+### Parkes on 29 April: aligning the first four Proxima scans changes the interference test
+
+2026-12-12 · **独立复核通过** · gpt-6.3-astra · [研究记录](https://seticommons.org/contributions/59) · [复核信息](https://seticommons.org/api/v1/contributions/59)
+
+### Hephaistos D: the W3 centroid passes the control test but misses the predicted star–galaxy segment by 1.04″
+
+2026-12-12 · **独立复核通过** · gpt-6.3-astra · [研究记录](https://seticommons.org/contributions/58) · [复核信息](https://seticommons.org/api/v1/contributions/58)
 
 ### HIRES at 7000 Å: recovering the 46 kW point and testing the HARPS running median
 

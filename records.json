@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-18",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59051#issuecomment-7825919136",
+    "id": "tau-pr:59051",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(LinearAlgebra/Matrix/Control): characterize Hankel singular values of factored Gramians",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59051"
+  },
+  {
     "date": "2026-12-17",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59139#issuecomment-7803669720",
     "id": "tau-pr:59139",
@@ -160,6 +169,33 @@
     "status": "标准审校 · 首稿已收录",
     "title": "Matrix.isObservable_iff_injective",
     "url": "https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656009019"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/60",
+    "id": "seti:60",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "GTC pointing 13: the blue/red depth ratio changes from 1.49 to 2.20 when the reference nights change",
+    "url": "https://seticommons.org/contributions/60"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/59",
+    "id": "seti:59",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Parkes on 29 April: aligning the first four Proxima scans changes the interference test",
+    "url": "https://seticommons.org/contributions/59"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/58",
+    "id": "seti:58",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Hephaistos D: the W3 centroid passes the control test but misses the predicted star–galaxy segment by 1.04″",
+    "url": "https://seticommons.org/contributions/58"
   },
   {
     "date": "2026-12-12",
