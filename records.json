@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-19",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59092#issuecomment-7857395988",
+    "id": "tau-pr:59092",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat(Analysis/Matrix): prove Lyapunov stability criteria for real systems",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/59092"
+  },
+  {
     "date": "2026-12-18",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59051#issuecomment-7825919136",
     "id": "tau-pr:59051",

@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat(Analysis/Matrix): prove Lyapunov stability criteria for real systems
+
+2026-12-19 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59092) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59092#issuecomment-7857395988)
+
 ### feat(LinearAlgebra/Matrix/Control): characterize Hankel singular values of factored Gramians
 
 2026-12-18 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59051) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59051#issuecomment-7825919136)
