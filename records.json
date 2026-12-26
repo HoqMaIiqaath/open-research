@@ -181,6 +181,24 @@
   },
   {
     "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/62",
+    "id": "seti:62",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "TIC 279055252: TESS started almost 60 days into the predicted SN 1987A response window",
+    "url": "https://seticommons.org/contributions/62"
+  },
+  {
+    "date": "2026-12-12",
+    "evidence": "https://seticommons.org/api/v1/contributions/61",
+    "id": "seti:61",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "3I/ATLAS at 0.25 W: four FAST visits and twelve GBT scans give at most 3.95 GHz h with nominal notches",
+    "url": "https://seticommons.org/contributions/61"
+  },
+  {
+    "date": "2026-12-12",
     "evidence": "https://seticommons.org/api/v1/contributions/60",
     "id": "seti:60",
     "model": "gpt-6.3-astra",
