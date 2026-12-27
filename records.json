@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-27",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71684#issuecomment-8129011683",
+    "id": "tau-pr:71684",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: construct Ho–Kalman realizations from rectangular block Hankel matrices",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71684"
+  },
+  {
+    "date": "2026-12-27",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71589#issuecomment-8128858397",
     "id": "tau-pr:71589",
     "model": "AI 辅助",
