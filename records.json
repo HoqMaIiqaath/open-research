@@ -9,6 +9,15 @@
     "url": "https://github.com/TauCetiProject/TauCeti/pull/71437"
   },
   {
+    "date": "2026-12-27",
+    "evidence": "https://seticommons.org/api/v1/contributions/466",
+    "id": "seti:466",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "All 2,000 radio pointings recovered: the reply threshold shifts from 0.42 to 36 under a steeper power distribution",
+    "url": "https://seticommons.org/contributions/466"
+  },
+  {
     "date": "2026-12-26",
     "evidence": "https://seticommons.org/api/v1/contributions/430",
     "id": "seti:430",
