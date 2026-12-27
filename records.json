@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-27",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71444#issuecomment-8128765382",
+    "id": "tau-pr:71444",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: prove sharpness of the heavy-ball convergence rate",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71444"
+  },
+  {
+    "date": "2026-12-27",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71437#issuecomment-8115399226",
     "id": "tau-pr:71437",
     "model": "AI 辅助",
