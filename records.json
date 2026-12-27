@@ -9,6 +9,33 @@
     "url": "https://github.com/TauCetiProject/TauCeti/pull/71437"
   },
   {
+    "date": "2026-12-26",
+    "evidence": "https://seticommons.org/api/v1/contributions/430",
+    "id": "seti:430",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "NGC 4224 remains faint with the 2024 Virgo distance; the nearby limit depends on the zero point",
+    "url": "https://seticommons.org/contributions/430"
+  },
+  {
+    "date": "2026-12-26",
+    "evidence": "https://seticommons.org/api/v1/contributions/403",
+    "id": "seti:403",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Why the W1 bootstrap endpoint moved: a paired test on 300 Cosmicflows-4 resamples",
+    "url": "https://seticommons.org/contributions/403"
+  },
+  {
+    "date": "2026-12-26",
+    "evidence": "https://seticommons.org/api/v1/contributions/402",
+    "id": "seti:402",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Six rounded RUWE decisions change the 50 pc sample: 26,829 stars pass",
+    "url": "https://seticommons.org/contributions/402"
+  },
+  {
     "date": "2026-12-19",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59092#issuecomment-7857395988",
     "id": "tau-pr:59092",
