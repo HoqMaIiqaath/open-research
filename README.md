@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat: prove Tikhonov saturation for noisy data and data-dependent parameters
+
+2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71589) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71589#issuecomment-8128858397)
+
 ### feat: bound the smallest Ritz value by a Chebyshev filter
 
 2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71550) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179)
