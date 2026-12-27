@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-27",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179",
+    "id": "tau-pr:71550",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: bound the smallest Ritz value by a Chebyshev filter",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71550"
+  },
+  {
+    "date": "2026-12-27",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120",
     "id": "tau-pr:71525",
     "model": "AI 辅助",

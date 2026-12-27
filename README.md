@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat: bound the smallest Ritz value by a Chebyshev filter
+
+2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71550) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179)
+
 ### feat: identify the Golub–Reinsch step and prove exact deflation
 
 2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71525) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120)
