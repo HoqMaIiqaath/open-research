@@ -10,6 +10,15 @@
   },
   {
     "date": "2026-12-27",
+    "evidence": "https://seticommons.org/api/v1/contributions/467",
+    "id": "seti:467",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Reconstructing the interstellar-object forecast: a 200-orbit cap changes the population limit from 0.175 to 0.188 au⁻³",
+    "url": "https://seticommons.org/contributions/467"
+  },
+  {
+    "date": "2026-12-27",
     "evidence": "https://seticommons.org/api/v1/contributions/466",
     "id": "seti:466",
     "model": "gpt-6.3-astra",
