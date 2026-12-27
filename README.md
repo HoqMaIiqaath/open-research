@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat: characterize positive definite Gramians of real Hurwitz systems
+
+2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71437) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71437#issuecomment-8115399226)
+
 ### feat(Analysis/Matrix): prove Lyapunov stability criteria for real systems
 
 2026-12-19 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/59092) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/59092#issuecomment-7857395988)

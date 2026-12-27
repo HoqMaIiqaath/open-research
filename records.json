@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-27",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71437#issuecomment-8115399226",
+    "id": "tau-pr:71437",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: characterize positive definite Gramians of real Hurwitz systems",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71437"
+  },
+  {
     "date": "2026-12-19",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/59092#issuecomment-7857395988",
     "id": "tau-pr:59092",
