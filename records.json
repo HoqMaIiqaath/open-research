@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-27",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71693#issuecomment-8132411799",
+    "id": "tau-pr:71693",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: bound Stiefel pullback costs after Newton–Schulz steps",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71693"
+  },
+  {
+    "date": "2026-12-27",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71684#issuecomment-8129011683",
     "id": "tau-pr:71684",
     "model": "AI 辅助",
