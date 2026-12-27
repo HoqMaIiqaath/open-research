@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat: identify the Golub–Reinsch step and prove exact deflation
+
+2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71525) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120)
+
 ### feat: prove sharpness of the heavy-ball convergence rate
 
 2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71444) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71444#issuecomment-8128765382)
