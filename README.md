@@ -8,6 +8,10 @@
 
 2026-12-28 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71675) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164)
 
+### feat: prove the Lanczos Ritz residual identity and Kato–Temple enclosure
+
+2026-12-28 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71495) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71495#issuecomment-8150649050)
+
 ### feat: bound conjugate gradient errors with outlying eigenvalues
 
 2026-12-28 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71456) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71456#issuecomment-8150559497)
