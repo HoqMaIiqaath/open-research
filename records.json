@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-28",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164",
+    "id": "tau-pr:71675",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: expand functions of the Gram operator in singular coordinates",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71675"
+  },
+  {
     "date": "2026-12-27",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71693#issuecomment-8132411799",
     "id": "tau-pr:71693",

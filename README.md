@@ -4,6 +4,10 @@
 
 ## Tau Ceti
 
+### feat: expand functions of the Gram operator in singular coordinates
+
+2026-12-28 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71675) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164)
+
 ### feat: bound Stiefel pullback costs after Newton–Schulz steps
 
 2026-12-27 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71693) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71693#issuecomment-8132411799)
