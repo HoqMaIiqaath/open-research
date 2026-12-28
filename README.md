@@ -8,6 +8,10 @@
 
 2026-12-28 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71675) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164)
 
+### feat: bound the backward error of a computed two-sided Householder reflection
+
+2026-12-28 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71607) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71607#issuecomment-8154668074)
+
 ### feat: prove the Lanczos Ritz residual identity and Kato–Temple enclosure
 
 2026-12-28 · **PR 已合入主分支** · AI 辅助 · [PR](https://github.com/TauCetiProject/TauCeti/pull/71495) · [合入记录](https://github.com/TauCetiProject/TauCeti/pull/71495#issuecomment-8150649050)

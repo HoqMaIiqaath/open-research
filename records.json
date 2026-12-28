@@ -10,6 +10,15 @@
   },
   {
     "date": "2026-12-28",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71607#issuecomment-8154668074",
+    "id": "tau-pr:71607",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: bound the backward error of a computed two-sided Householder reflection",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71607"
+  },
+  {
+    "date": "2026-12-28",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71495#issuecomment-8150649050",
     "id": "tau-pr:71495",
     "model": "AI 辅助",
