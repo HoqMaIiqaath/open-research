@@ -5,16 +5,16 @@
 | 项目目录 | 最近记录 |
 | :--- | :--- |
 | <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (30) | 2026.12.29 · [Lanczos 求积的精确次数与第 2k 阶矩误差](https://github.com/TauCetiProject/TauCeti/pull/71566) |
-| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (29) | 2026.12.27 · [The 30 pc Gaia limits reproduce, but W4 upper limits hide signed flux and Ross 888 changes class with epoch](https://seticommons.org/contributions/478) |
+| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (29) | 2026.12.27 · [30 秒差距内的 Gaia 恒星：W4 通量上限与 Ross 888 在不同时期的邻星判定](https://seticommons.org/contributions/478) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## 研究札记
 
-### Arnoldi 基矩阵有零列，为什么 GMRES 的残差范数不变？
+### 时间对得上，亮光来自哪里？
 
-取 A = diag(1, 2, 3, 4)，b = (1, 1, 0, 0)，从零向量出发。b 和 Ab 张成前两个坐标轴所在的平面。由于 A²b = 3Ab − 2b，第三步没有新方向，Arnoldi 基矩阵 Q₃ 的第三列为零。每个候选解的残差仍在这个平面内，而前两列恰好是平面的一组标准正交基，用它们取坐标就能保留残差的长度。一般地，第 k 步的完整残差落在第 k+1 个 Krylov 子空间内，取 Arnoldi 坐标后范数不变。因此，即使子空间不再增长，求解一个 (k+1) × k 的最小二乘问题仍与 GMRES 等价。这个例子中，x = (3b − Ab)/2 = (1, 1/2, 0, 0) 使两个问题的残差都为零。
+在 SN 1987A 信标搜索中，TESS 在恒星 TIC 220404759 周围的测光孔径内记录到一次突然增亮，幅度为 1.663%。这次增亮与预测的响应时刻只相差 0.0168 个标准差。从峰值时的图像中减去参考图像，可以看到一条从图像边缘斜伸向恒星的亮痕。扣除星像和指向变化后，最强的残差仍是局部噪声的 61 倍。这条亮痕的形状与粒子穿过探测器留下的轨迹相符。把五颗星各自的时间窗口移到曝光时长相近的其他时段，约 70% 的组合也能得到至少同样强的峰值聚集。
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71514)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71514#issuecomment-8183448882)　·　[全部 7 篇 →](archive/notes.md)
+**[SETI Commons](https://seticommons.org/contributions/401)** · [独立复核通过](https://seticommons.org/api/v1/contributions/401)　·　[全部 8 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 

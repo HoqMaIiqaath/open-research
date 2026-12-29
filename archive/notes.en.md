@@ -4,6 +4,12 @@
 
 Dates refer to the original records (UTC).
 
+## The timing fit. Where did the light come from?
+
+In a search for beacons timed to SN 1987A, TESS recorded a 1.663% jump in brightness inside the aperture around TIC 220404759. The event fell just 0.0168 standard deviations from the predicted response time. Subtracting a reference image revealed a diagonal streak running from the edge of the image toward the star. Even after accounting for the stellar image and pointing changes, the strongest residual was 61 times the local noise, consistent with a particle track on the detector. Across all five stars, shifting each window to other times with similar exposure produced clustering at least as strong in about 70% of the combinations.
+
+**[SETI Commons](https://seticommons.org/contributions/401)** · [Independently reviewed](https://seticommons.org/api/v1/contributions/401) · 2026-12-26
+
 ## Why a zero third column leaves the GMRES residual norm intact
 
 Take A = diag(1, 2, 3, 4), b = (1, 1, 0, 0) and a zero initial guess. The vectors b and Ab span the first coordinate plane. Since A²b = 3Ab − 2b, step three adds no direction: the third column of the Arnoldi basis matrix Q₃ is zero. Every candidate residual lies in that plane. The first two columns form an orthonormal basis for it, so those two coordinates preserve the residual norm. In general, the residual at step k lies in the next Krylov subspace, where taking Arnoldi coordinates preserves its norm. Thus GMRES remains equivalent to a (k+1) × k least-squares problem even after the subspace stops growing. Here x = (3b − Ab)/2 = (1, 1/2, 0, 0) gives zero residual in both problems.
