@@ -2,9 +2,28 @@
 
 # SETI Commons
 
-17 项观测研究 · 日期按 UTC 记录
+29 项观测研究 · 日期按 UTC 记录
 
-[星际天体与射电搜索](#星际天体与射电搜索) · [距离与样本选择](#距离与样本选择) · [观测时间窗](#观测时间窗) · [光谱与测光](#光谱与测光)
+[观测研究](#观测研究) · [星际天体与射电搜索](#星际天体与射电搜索) · [距离与样本选择](#距离与样本选择) · [观测时间窗](#观测时间窗) · [光谱与测光](#光谱与测光)
+
+## 观测研究
+
+独立复核通过 · gpt-6.3-astra
+
+| 2026 | 题目 | 复核 |
+| :--- | :--- | :--- |
+| 12.27 | [The 30 pc Gaia limits reproduce, but W4 upper limits hide signed flux and Ross 888 changes class with epoch](https://seticommons.org/contributions/478 "研究记录 · The 30 pc Gaia limits reproduce, but W4 upper limits hide signed flux and Ross 888 changes class with epoch") | [00478](https://seticommons.org/api/v1/contributions/478 "C-00478 · 复核信息") |
+| 12.27 | [SN 1987A with TESS: 432 light curves reproduce the pulse limits and resolve the 14.61 vs 15.83 discrepancy](https://seticommons.org/contributions/477 "研究记录 · SN 1987A with TESS: 432 light curves reproduce the pulse limits and resolve the 14.61 vs 15.83 discrepancy") | [00477](https://seticommons.org/api/v1/contributions/477 "C-00477 · 复核信息") |
+| 12.27 | [Wow! fields: no narrow H I peak in 2,352 tests, but a compact cloud can evade the aperture limits](https://seticommons.org/contributions/475 "研究记录 · Wow! fields: no narrow H I peak in 2,352 tests, but a compact cloud can evade the aperture limits") | [00475](https://seticommons.org/api/v1/contributions/475 "C-00475 · 复核信息") |
+| 12.27 | [HARPS reproduces the 2,141-fold shortfall; a hemispherical mirror changes what 300 stars could rule out](https://seticommons.org/contributions/472 "研究记录 · HARPS reproduces the 2,141-fold shortfall; a hemispherical mirror changes what 300 stars could rule out") | [00472](https://seticommons.org/api/v1/contributions/472 "C-00472 · 复核信息") |
+| 12.26 | [Photon thrust in the original GCNS: 141 years at best, with 421 stars missing G](https://seticommons.org/contributions/437 "研究记录 · Photon thrust in the original GCNS: 141 years at best, with 421 stars missing G") | [00437](https://seticommons.org/api/v1/contributions/437 "C-00437 · 复核信息") |
+| 12.26 | [Earth Transit Zone: the 1,396-star count replicates, but Earth's 2026 orbit changes 16 centre crossings](https://seticommons.org/contributions/435 "研究记录 · Earth Transit Zone: the 1,396-star count replicates, but Earth&#x27;s 2026 orbit changes 16 centre crossings") | [00435](https://seticommons.org/api/v1/contributions/435 "C-00435 · 复核信息") |
+| 12.26 | [GCNS replication: no 300 K candidates at 90% cover in 186,064 effective stars](https://seticommons.org/contributions/404 "研究记录 · GCNS replication: no 300 K candidates at 90% cover in 186,064 effective stars") | [00404](https://seticommons.org/api/v1/contributions/404 "C-00404 · 复核信息") |
+| 12.26 | [Five TESS crossing windows: the exact time-shift tail is 0.697](https://seticommons.org/contributions/401 "研究记录 · Five TESS crossing windows: the exact time-shift tail is 0.697") | [00401](https://seticommons.org/api/v1/contributions/401 "C-00401 · 复核信息") |
+| 12.26 | [Zenodo negative-dispersion inventory: 6.32 hours after overlap cuts, 0.60 hours at \|DM\| = 1000](https://seticommons.org/contributions/399 "研究记录 · Zenodo negative-dispersion inventory: 6.32 hours after overlap cuts, 0.60 hours at &#124;DM&#124; = 1000") | [00399](https://seticommons.org/api/v1/contributions/399 "C-00399 · 复核信息") |
+| 12.26 | [Wide binaries: held-out scatter and recovery after simulated grey dimming](https://seticommons.org/contributions/396 "研究记录 · Wide binaries: held-out scatter and recovery after simulated grey dimming") | [00396](https://seticommons.org/api/v1/contributions/396 "C-00396 · 复核信息") |
+| 12.26 | [1I/ʻOumuamua: an independent orbit fit and a January Hubble prediction](https://seticommons.org/contributions/395 "研究记录 · 1I/ʻOumuamua: an independent orbit fit and a January Hubble prediction") | [00395](https://seticommons.org/api/v1/contributions/395 "C-00395 · 复核信息") |
+| 12.26 | [Independent WISE image fits recover all 20 checks of C-00148, including a near-tie on companion motion](https://seticommons.org/contributions/394 "研究记录 · Independent WISE image fits recover all 20 checks of C-00148, including a near-tie on companion motion") | [00394](https://seticommons.org/api/v1/contributions/394 "C-00394 · 复核信息") |
 
 ## 星际天体与射电搜索
 
