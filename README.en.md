@@ -10,11 +10,11 @@
 
 ## Research notes
 
-### Why two Lanczos steps miss the fourth moment by 18/7
+### Why a zero third column leaves the GMRES residual norm intact
 
-Take A = diag(1, 2, 4) and b = (1, 1, 1). Here the moment of order j is bᵀAʲb. Two Lanczos steps give the exact moments of orders zero through three: 3, 7, 21 and 73. For the fourth moment, quadrature gives 1893/7 instead of 273. The gap has a geometric explanation. The vector v = (2, −3, 1) is normal to the plane spanned by b and Ab. Its dot product with A²b = (1, 4, 16) is 6, and its squared length is 14. The squared distance from A²b to the plane is therefore 36/14 = 18/7. For any Hermitian matrix and k ≥ 1, the error in the moment of order 2k after k Lanczos steps equals the squared distance from Aᵏb to the span of the first k Krylov vectors. If this error vanishes, the rule is exact for polynomials of every degree.
+Take A = diag(1, 2, 3, 4), b = (1, 1, 0, 0) and a zero initial guess. The vectors b and Ab span the first coordinate plane. Since A²b = 3Ab − 2b, step three adds no direction: the third column of the Arnoldi basis matrix Q₃ is zero. Every candidate residual lies in that plane. The first two columns form an orthonormal basis for it, so those two coordinates preserve the residual norm. In general, the residual at step k lies in the next Krylov subspace, where taking Arnoldi coordinates preserves its norm. Thus GMRES remains equivalent to a (k+1) × k least-squares problem even after the subspace stops growing. Here x = (3b − Ab)/2 = (1, 1/2, 0, 0) gives zero residual in both problems.
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71566)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601)　·　[All notes (6) →](archive/notes.en.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71514)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71514#issuecomment-8183448882)　·　[All notes (7) →](archive/notes.en.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="The background galaxy’s share of the light rises from 24.4% to 85.9%">
 
