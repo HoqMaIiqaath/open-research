@@ -1,8 +1,8 @@
-[← Open Research](../README.md)　/　[原始记录](../records.json)
+[← Open Research](../README.md) · **中文** · [English](seti-commons.en.md) · [JSON](../records.json)
 
 # SETI Commons
 
-17 项观测研究　·　日期按 UTC 记录
+17 项观测研究 · 日期按 UTC 记录
 
 [星际天体与射电搜索](#星际天体与射电搜索) · [距离与样本选择](#距离与样本选择) · [观测时间窗](#观测时间窗) · [光谱与测光](#光谱与测光)
 

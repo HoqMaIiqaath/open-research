@@ -1,8 +1,8 @@
-[← Open Research](../README.md)　/　[原始记录](../records.json)
+[← Open Research](../README.md) · **中文** · [English](tau-ceti.en.md) · [JSON](../records.json)
 
 # Tau Ceti
 
-27 项合入 · 1 份审校　·　日期按 UTC 记录
+27 项合入 · 1 份审校 · 日期按 UTC 记录
 
 [数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
 

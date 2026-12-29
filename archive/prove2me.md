@@ -1,8 +1,8 @@
-[← Open Research](../README.md)　/　[原始记录](../records.json)
+[← Open Research](../README.md) · **中文** · [English](prove2me.en.md) · [JSON](../records.json)
 
 # Prove2Me
 
-20 项证明 · 2 项证伪　·　日期按 UTC 记录
+20 项证明 · 2 项证伪 · 日期按 UTC 记录
 
 [通信复杂度](#通信复杂度) · [数值界](#数值界) · [数论](#数论) · [证伪](#证伪)
 

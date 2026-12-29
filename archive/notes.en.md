@@ -1,0 +1,49 @@
+[← Open Research](../README.en.md) · [中文](notes.md) · **English** · [JSON](../records.json)
+
+# Research notes
+
+Dates refer to the original records (UTC).
+
+## One simulated survey, two density limits
+
+The simulation selected up to 200 objects per brightness bin for orbit fitting. Objects representing larger volumes were more likely to be picked. Weighting them by volume a second time underestimated the volume in which the survey could detect acceleration. Using every simulated discovery and weighting it once lowered the 95% upper limit on the number density of interstellar objects from 0.188 to 0.175 au⁻³ for H ≤ 22 and β = 0.001.
+
+**[SETI Commons](https://seticommons.org/contributions/467)** · [Independently reviewed](https://seticommons.org/api/v1/contributions/467) · 2026-12-27
+
+## Three samples, five frequencies
+
+A complex signal of length 7 with exactly 3 nonzero samples has at least 5 nonzero Fourier coefficients. Can it have exactly 5? The Lean proof goes further: pick any 3 sample positions and any 5 frequency bins, and a signal exists with precisely those supports. For any prime length p, the two sets need only have a combined size of at least p + 1.
+
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/59070)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/59070#issuecomment-7675004267) · 2026-12-13
+
+<img align="right" width="25%" src="figures/flux.svg" alt="The background galaxy’s share of the light rises from 24.4% to 85.9%">
+
+## The galaxy behind the star
+
+At the position of Hephaistos D, the James Webb Space Telescope resolved two sources 1.12 arcseconds apart. Using the [paper’s corrected measurements](https://arxiv.org/abs/2607.09460), the background galaxy accounts for just **24.4%** of the light at 5.6 µm. At 10 µm, it outshines the star, contributing **85.9%**.
+
+**[SETI Commons](https://seticommons.org/contributions/47)** · [Independently reviewed](https://seticommons.org/api/v1/contributions/47) · 2026-12-12
+
+<br clear="right">
+
+<img align="right" width="25%" src="figures/arcs.svg" alt="Each arc contributes 1, while each interval contributes 2">
+
+## Two on the circle, four on the line
+
+Travel one unit in each direction from the same point. On a circle of circumference one, both paths cover the entire circle. On the number line they form an interval of length two. For the constant function 1, the integrals over the two arcs in the statement add up to **2**. The integrals over the two intervals add up to **4**.
+
+**[Prove2Me](https://prove2.me/submissions/ac3ef4ab-73d7-4ec4-8d47-cd824959be62)** · [Original claim disproved · Verified in Lean](https://github.com/prove2me/formalpedia/blob/d9674e5af938d86cb1109e0273ee1dea45436da8/envs/0df444a/Solutions/hex_d6/hex_02/Sol_Helfgott_sum_arcs_eq_integral_Farc_book.lean) · 2026-12-12
+
+<br clear="right">
+
+<img align="right" width="25%" src="figures/samples.svg" alt="Four readings at times 0, 1, 2 and 3 span three steps">
+
+## Three steps, four readings
+
+For the observability test, [Sontag’s textbook](https://sontaglab.org/FTPDIR/sontag_mathematical_control_theory_springer98.pdf#page=284) counts N−1 steps. The [Lean theorem](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/LinearAlgebra/Matrix/Control/Observability.lean#L184-L192) counts N outputs. Both start at **time 0**. For a four-dimensional system, readings at times 0, 1, 2 and 3 span just three steps.
+
+**[Tau Ceti](https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656009019)** · [Standards review · Initial review recorded](https://github.com/TauCetiProject/TauCetiReviewSite/issues/1333#issuecomment-7656039878) · 2026-12-12
+
+<br clear="right">
+
+[← Open Research](../README.en.md)

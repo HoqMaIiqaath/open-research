@@ -1,14 +1,20 @@
 ![Open Research · 数学与天文](archive/figures/open-research.svg)
 
-[HoqMaIiqaath](https://github.com/HoqMaIiqaath) · **67** 条 AI 协作记录 · [JSON](records.json)
+**中文** · [English](README.en.md) · **67** 条 AI 协作记录 · [JSON](records.json)
 
-| 项目目录 | 收录 | 最近记录 |
-| :--- | ---: | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** | 28&nbsp;条 | 2026.12.28 · [用奇异向量展开格拉姆算子的连续函数](https://github.com/TauCetiProject/TauCeti/pull/71675) |
-| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** | 17&nbsp;条 | 2026.12.27 · [星际天体模拟：轨道数上限如何影响数密度估计](https://seticommons.org/contributions/467) |
-| <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** | 22&nbsp;条 | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
+| 项目目录 | 最近记录 |
+| :--- | :--- |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (28) | 2026.12.28 · [用奇异向量展开格拉姆算子的连续函数](https://github.com/TauCetiProject/TauCeti/pull/71675) |
+| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (17) | 2026.12.27 · [星际天体模拟：轨道数上限如何影响数密度估计](https://seticommons.org/contributions/467) |
+| <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## 研究札记
+
+### 同一场模拟巡天，两个密度上限
+
+模拟巡天时，每个亮度组最多抽取 200 个天体来拟合轨道。每个天体代表的空间体积越大，入选的机会就越高。统计时再按体积加权，就会低估这次巡天能测出加速度的有效体积。在 β = 0.001 的模型中，研究者对绝对星等 H ≤ 22 的星际天体做了复算。纳入模拟中发现的全部天体、只加权一次后，数密度的 95% 上限从 0.188 降至 0.175 au⁻³。
+
+**[SETI Commons](https://seticommons.org/contributions/467)** · [独立复核通过](https://seticommons.org/api/v1/contributions/467)　·　[全部 5 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 
@@ -42,4 +48,4 @@
 
 ---
 
-各项目目录保留原始题名、审核状态和公开回执。日期按 UTC 记录。
+[HoqMaIiqaath](https://github.com/HoqMaIiqaath) · 各项目目录保留原始题名、审核状态和公开回执。日期按 UTC 记录。
