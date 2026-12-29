@@ -4,17 +4,17 @@
 
 | Project | Latest entry |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (29) | 2026.12.29 · [determine the exact degree of the Lanczos moment rule](https://github.com/TauCetiProject/TauCeti/pull/71566) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (29) | 2026.12.29 · [Degree of exactness and the order-2k moment error in Lanczos quadrature](https://github.com/TauCetiProject/TauCeti/pull/71566) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.en.md)** (17) | 2026.12.27 · [How a 200-orbit cap affects the estimated density of interstellar objects](https://seticommons.org/contributions/467) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.en.md)** (22) | 2026.12.13 · [PSM for MOD q: a √q lower bound on the largest local alphabet](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## Research notes
 
-### One simulated survey, two density limits
+### Why two Lanczos steps miss the fourth moment by 18/7
 
-The simulation selected up to 200 objects per brightness bin for orbit fitting. Objects representing larger volumes were more likely to be picked. Weighting them by volume a second time underestimated the volume in which the survey could detect acceleration. Using every simulated discovery and weighting it once lowered the 95% upper limit on the number density of interstellar objects from 0.188 to 0.175 au⁻³ for H ≤ 22 and β = 0.001.
+Take A = diag(1, 2, 4) and b = (1, 1, 1). Here the moment of order j is bᵀAʲb. Two Lanczos steps give the exact moments of orders zero through three: 3, 7, 21 and 73. For the fourth moment, quadrature gives 1893/7 instead of 273. The gap has a geometric explanation. The vector v = (2, −3, 1) is normal to the plane spanned by b and Ab. Its dot product with A²b = (1, 4, 16) is 6, and its squared length is 14. The squared distance from A²b to the plane is therefore 36/14 = 18/7. For any Hermitian matrix and k ≥ 1, the error in the moment of order 2k after k Lanczos steps equals the squared distance from Aᵏb to the span of the first k Krylov vectors. If this error vanishes, the rule is exact for polynomials of every degree.
 
-**[SETI Commons](https://seticommons.org/contributions/467)** · [Independently reviewed](https://seticommons.org/api/v1/contributions/467)　·　[All notes (5) →](archive/notes.en.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71566)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601)　·　[All notes (6) →](archive/notes.en.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="The background galaxy’s share of the light rises from 24.4% to 85.9%">
 

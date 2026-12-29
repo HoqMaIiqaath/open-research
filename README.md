@@ -4,17 +4,17 @@
 
 | 项目目录 | 最近记录 |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (29) | 2026.12.29 · [determine the exact degree of the Lanczos moment rule](https://github.com/TauCetiProject/TauCeti/pull/71566) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (29) | 2026.12.29 · [Lanczos 求积的精确次数与第 2k 阶矩误差](https://github.com/TauCetiProject/TauCeti/pull/71566) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (17) | 2026.12.27 · [星际天体模拟：轨道数上限如何影响数密度估计](https://seticommons.org/contributions/467) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## 研究札记
 
-### 同一场模拟巡天，两个密度上限
+### 两步 Lanczos 求积，四阶矩为什么少了 18/7？
 
-模拟巡天时，每个亮度组最多抽取 200 个天体来拟合轨道。每个天体代表的空间体积越大，入选的机会就越高。统计时再按体积加权，就会低估这次巡天能测出加速度的有效体积。在 β = 0.001 的模型中，研究者对绝对星等 H ≤ 22 的星际天体做了复算。纳入模拟中发现的全部天体、只加权一次后，数密度的 95% 上限从 0.188 降至 0.175 au⁻³。
+取 A = diag(1, 2, 4)，b = (1, 1, 1)。第 j 阶矩是 bᵀAʲb。两步 Lanczos 求积算出的零至三阶矩依次为 3、7、21、73，全部精确。四阶矩的真值是 273，求积结果却是 1893/7。差值可以从几何上算出：b 和 Ab 张成的平面有法向量 v = (2, −3, 1)。A²b = (1, 4, 16) 与 v 的内积为 6，而 v 的长度平方为 14，所以 A²b 到这个平面的距离平方是 36/14 = 18/7。一般地，对厄米矩阵做 k 步 Lanczos（k ≥ 1），第 2k 阶矩的误差恰好是 Aᵏb 到前 k 个 Krylov 向量所张成空间的距离平方。这个误差一旦为零，求积对任意次数的多项式都精确。
 
-**[SETI Commons](https://seticommons.org/contributions/467)** · [独立复核通过](https://seticommons.org/api/v1/contributions/467)　·　[全部 5 篇 →](archive/notes.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71566)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601)　·　[全部 6 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 

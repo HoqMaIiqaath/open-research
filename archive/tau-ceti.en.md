@@ -4,15 +4,7 @@
 
 28 merged PRs · 1 standards review · Dates in UTC
 
-[Merged contributions](#merged-contributions) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
-
-## Merged contributions
-
-PR merged into main · AI-assisted
-
-| 2026 | Title | Merge |
-| :--- | :--- | :--- |
-| 12.29 | [determine the exact degree of the Lanczos moment rule](https://github.com/TauCetiProject/TauCeti/pull/71566 "Pull request · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "Merge") |
+[Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
 
 ## Numerical methods
 
@@ -20,6 +12,7 @@ PR merged into main · AI-assisted
 
 | 2026 | Title | Merge |
 | :--- | :--- | :--- |
+| 12.29 | [Degree of exactness and the order-2k moment error in Lanczos quadrature](https://github.com/TauCetiProject/TauCeti/pull/71566 "Pull request · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "Merge") |
 | 12.28 | [Singular vector expansions for continuous functions of a Gram operator](https://github.com/TauCetiProject/TauCeti/pull/71675 "Pull request · feat: expand functions of the Gram operator in singular coordinates") | [#71675](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164 "Merge") |
 | 12.28 | [Backward error bounds for a two-sided Householder reflection](https://github.com/TauCetiProject/TauCeti/pull/71607 "Pull request · feat: bound the backward error of a computed two-sided Householder reflection") | [#71607](https://github.com/TauCetiProject/TauCeti/pull/71607#issuecomment-8154668074 "Merge") |
 | 12.28 | [The Lanczos Ritz residual identity and the Kato–Temple bound](https://github.com/TauCetiProject/TauCeti/pull/71495 "Pull request · feat: prove the Lanczos Ritz residual identity and Kato–Temple enclosure") | [#71495](https://github.com/TauCetiProject/TauCeti/pull/71495#issuecomment-8150649050 "Merge") |

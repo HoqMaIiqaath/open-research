@@ -4,15 +4,7 @@
 
 28 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[合入记录](#合入记录) · [数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
-
-## 合入记录
-
-PR 已合入主分支 · AI 辅助
-
-| 2026 | 题目 | 合入 |
-| :--- | :--- | :--- |
-| 12.29 | [determine the exact degree of the Lanczos moment rule](https://github.com/TauCetiProject/TauCeti/pull/71566 "PR · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "合入记录") |
+[数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
 
 ## 数值计算
 
@@ -20,6 +12,7 @@ PR 已合入主分支 · AI 辅助
 
 | 2026 | 题目 | 合入 |
 | :--- | :--- | :--- |
+| 12.29 | [Lanczos 求积的精确次数与第 2k 阶矩误差](https://github.com/TauCetiProject/TauCeti/pull/71566 "PR · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "合入记录") |
 | 12.28 | [用奇异向量展开格拉姆算子的连续函数](https://github.com/TauCetiProject/TauCeti/pull/71675 "PR · feat: expand functions of the Gram operator in singular coordinates") | [#71675](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164 "合入记录") |
 | 12.28 | [双侧 Householder 反射计算的后向误差界](https://github.com/TauCetiProject/TauCeti/pull/71607 "PR · feat: bound the backward error of a computed two-sided Householder reflection") | [#71607](https://github.com/TauCetiProject/TauCeti/pull/71607#issuecomment-8154668074 "合入记录") |
 | 12.28 | [Lanczos 法的 Ritz 残差与 Kato–Temple 界](https://github.com/TauCetiProject/TauCeti/pull/71495 "PR · feat: prove the Lanczos Ritz residual identity and Kato–Temple enclosure") | [#71495](https://github.com/TauCetiProject/TauCeti/pull/71495#issuecomment-8150649050 "合入记录") |

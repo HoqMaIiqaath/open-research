@@ -4,6 +4,12 @@
 
 Dates refer to the original records (UTC).
 
+## Why two Lanczos steps miss the fourth moment by 18/7
+
+Take A = diag(1, 2, 4) and b = (1, 1, 1). Here the moment of order j is bᵀAʲb. Two Lanczos steps give the exact moments of orders zero through three: 3, 7, 21 and 73. For the fourth moment, quadrature gives 1893/7 instead of 273. The gap has a geometric explanation. The vector v = (2, −3, 1) is normal to the plane spanned by b and Ab. Its dot product with A²b = (1, 4, 16) is 6, and its squared length is 14. The squared distance from A²b to the plane is therefore 36/14 = 18/7. For any Hermitian matrix and k ≥ 1, the error in the moment of order 2k after k Lanczos steps equals the squared distance from Aᵏb to the span of the first k Krylov vectors. If this error vanishes, the rule is exact for polynomials of every degree.
+
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71566)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601) · 2026-12-29
+
 ## One simulated survey, two density limits
 
 The simulation selected up to 200 objects per brightness bin for orbit fitting. Objects representing larger volumes were more likely to be picked. Weighting them by volume a second time underestimated the volume in which the survey could detect acceleration. Using every simulated discovery and weighting it once lowered the 95% upper limit on the number density of interstellar objects from 0.188 to 0.175 au⁻³ for H ≤ 22 and β = 0.001.
