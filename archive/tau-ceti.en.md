@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-27 merged PRs · 1 standards review · Dates in UTC
+28 merged PRs · 1 standards review · Dates in UTC
 
-[Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Merged contributions](#merged-contributions) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+
+## Merged contributions
+
+PR merged into main · AI-assisted
+
+| 2026 | Title | Merge |
+| :--- | :--- | :--- |
+| 12.29 | [determine the exact degree of the Lanczos moment rule](https://github.com/TauCetiProject/TauCeti/pull/71566 "Pull request · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "Merge") |
 
 ## Numerical methods
 

@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-27 项合入 · 1 份审校 · 日期按 UTC 记录
+28 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+[合入记录](#合入记录) · [数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+
+## 合入记录
+
+PR 已合入主分支 · AI 辅助
+
+| 2026 | 题目 | 合入 |
+| :--- | :--- | :--- |
+| 12.29 | [determine the exact degree of the Lanczos moment rule](https://github.com/TauCetiProject/TauCeti/pull/71566 "PR · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "合入记录") |
 
 ## 数值计算
 
