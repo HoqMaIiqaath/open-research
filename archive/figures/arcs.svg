@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="196" viewBox="0 0 300 196" role="img">
+<title>积分之和：两条圆弧各为 1，两个区间各为 2</title>
+<rect width="300" height="196" fill="#f7f3e8"/>
+<pattern id="ticks" width="12" height="12" patternUnits="userSpaceOnUse"><circle r="1.2" cx="6" cy="6" fill="#c6cec2"/></pattern>
+<rect width="300" height="196" fill="url(#ticks)"/>
+<circle cx="58" cy="58" r="28" stroke="#397a7b" stroke-width="6" fill="#f7f3e8"/>
+<text x="58" y="66" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#102c38" >1</text>
+<circle cx="142" cy="58" r="28" stroke="#397a7b" stroke-width="6" fill="#f7f3e8"/>
+<text x="142" y="66" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#102c38" >1</text>
+<text x="100" y="66" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#102c38" >+</text>
+<text x="226" y="68" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="32" fill="#102c38" font-weight="bold">= 2</text>
+<path d="M28 127H172M28 159H172" stroke="#c1512c" stroke-width="6"/>
+<circle cx="28" cy="127" r="5" stroke-width="3.5" stroke="#c1512c" fill="#f7f3e8"/>
+<circle cx="28" cy="159" r="5" stroke-width="3.5" stroke="#c1512c" fill="#f7f3e8"/>
+<circle cx="172" cy="127" r="5" stroke-width="3.5" stroke="#c1512c" fill="#f7f3e8"/>
+<circle cx="172" cy="159" r="5" stroke-width="3.5" stroke="#c1512c" fill="#f7f3e8"/>
+<circle cx="100" cy="127" r="14" fill="#f7f3e8"/>
+<text x="100" y="135" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#102c38" >2</text>
+<circle cx="100" cy="159" r="14" fill="#f7f3e8"/>
+<text x="100" y="167" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#102c38" >2</text>
+<text x="226" y="154" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="32" fill="#102c38" font-weight="bold">= 4</text>
+</svg>
