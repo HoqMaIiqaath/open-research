@@ -1,10 +1,10 @@
 ![Open Research · Mathematics and astronomy](archive/figures/open-research.svg)
 
-[中文](README.md) · **English** · **68** AI-assisted records · [JSON](records.json)
+[中文](README.md) · **English** · **69** AI-assisted records · [JSON](records.json)
 
 | Project | Latest entry |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (29) | 2026.12.29 · [Degree of exactness and the order-2k moment error in Lanczos quadrature](https://github.com/TauCetiProject/TauCeti/pull/71566) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (30) | 2026.12.29 · [Degree of exactness and the order-2k moment error in Lanczos quadrature](https://github.com/TauCetiProject/TauCeti/pull/71566) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.en.md)** (17) | 2026.12.27 · [How a 200-orbit cap affects the estimated density of interstellar objects](https://seticommons.org/contributions/467) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.en.md)** (22) | 2026.12.13 · [PSM for MOD q: a √q lower bound on the largest local alphabet](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 

@@ -1,10 +1,10 @@
 ![Open Research · 数学与天文](archive/figures/open-research.svg)
 
-**中文** · [English](README.en.md) · **68** 条 AI 协作记录 · [JSON](records.json)
+**中文** · [English](README.en.md) · **69** 条 AI 协作记录 · [JSON](records.json)
 
 | 项目目录 | 最近记录 |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (29) | 2026.12.29 · [Lanczos 求积的精确次数与第 2k 阶矩误差](https://github.com/TauCetiProject/TauCeti/pull/71566) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (30) | 2026.12.29 · [Lanczos 求积的精确次数与第 2k 阶矩误差](https://github.com/TauCetiProject/TauCeti/pull/71566) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (17) | 2026.12.27 · [星际天体模拟：轨道数上限如何影响数密度估计](https://seticommons.org/contributions/467) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 

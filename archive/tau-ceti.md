@@ -2,9 +2,9 @@
 
 # Tau Ceti
 
-28 项合入 · 1 份审校 · 日期按 UTC 记录
+29 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+[数值计算](#数值计算) · [合入记录](#合入记录) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
 
 ## 数值计算
 
@@ -22,6 +22,14 @@ PR 已合入主分支 · AI 辅助
 | 12.27 | [用切比雪夫滤波估计最小 Ritz 值的上界](https://github.com/TauCetiProject/TauCeti/pull/71550 "PR · feat: bound the smallest Ritz value by a Chebyshev filter") | [#71550](https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179 "合入记录") |
 | 12.27 | [Golub–Reinsch 迭代与特征值移位下的精确降阶](https://github.com/TauCetiProject/TauCeti/pull/71525 "PR · feat: identify the Golub–Reinsch step and prove exact deflation") | [#71525](https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120 "合入记录") |
 | 12.27 | [重球法收敛速率上界的可达性](https://github.com/TauCetiProject/TauCeti/pull/71444 "PR · feat: prove sharpness of the heavy-ball convergence rate") | [#71444](https://github.com/TauCetiProject/TauCeti/pull/71444#issuecomment-8128765382 "合入记录") |
+
+## 合入记录
+
+PR 已合入主分支 · AI 辅助
+
+| 2026 | 题目 | 合入 |
+| :--- | :--- | :--- |
+| 12.29 | [reduce GMRES to the Arnoldi least-squares problem](https://github.com/TauCetiProject/TauCeti/pull/71514 "PR · feat: reduce GMRES to the Arnoldi least-squares problem") | [#71514](https://github.com/TauCetiProject/TauCeti/pull/71514#issuecomment-8183448882 "合入记录") |
 
 ## 系统与控制
 

@@ -9,6 +9,15 @@
     "url": "https://github.com/TauCetiProject/TauCeti/pull/71566"
   },
   {
+    "date": "2026-12-29",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71514#issuecomment-8183448882",
+    "id": "tau-pr:71514",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: reduce GMRES to the Arnoldi least-squares problem",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71514"
+  },
+  {
     "date": "2026-12-28",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164",
     "id": "tau-pr:71675",
