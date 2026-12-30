@@ -4,6 +4,12 @@
 
 Dates refer to the original records (UTC).
 
+## Why an extra loop leaves the solution unchanged
+
+Suppose a complex matrix A has eigenvalues −2 and 2, while B has only the eigenvalue 0. Every disk containing −2 and 2 also contains their midpoint, 0. To enclose just the eigenvalues of A, trace two circles of radius 1 counterclockwise, one centered at −2 and the other at 2. Integrate (zI−A)⁻¹C(zI−B)⁻¹ along each circle, add the integrals and divide by 2πi. The result is the unique solution X of AX−XB=C. Now add a counterclockwise circle of radius 4 centered at 0. Why does the answer stay the same? For any cycle avoiding both spectra with constant winding numbers j on the spectrum of A and k on that of B, the normalized integral satisfies AX−XB=(j−k)C. The extra circle changes (1,0) to (2,1). The difference is still one, so the solution is unchanged.
+
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71710)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116) · 2026-12-30
+
 ## The timing fit. Where did the light come from?
 
 In a search for beacons timed to SN 1987A, TESS recorded a 1.663% jump in brightness inside the aperture around TIC 220404759. The event fell just 0.0168 standard deviations from the predicted response time. Subtracting a reference image revealed a diagonal streak running from the edge of the image toward the star. Even after accounting for the stellar image and pointing changes, the strongest residual was 61 times the local noise, consistent with a particle track on the detector. Across all five stars, shifting each window to other times with similar exposure produced clustering at least as strong in about 70% of the combinations.

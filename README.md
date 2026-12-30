@@ -4,17 +4,17 @@
 
 | 项目目录 | 最近记录 |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (31) | 2026.12.30 · [solve the Sylvester equation on general separating cycles](https://github.com/TauCetiProject/TauCeti/pull/71710) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (31) | 2026.12.30 · [用绕数相差一的积分回路求解 Sylvester 方程](https://github.com/TauCetiProject/TauCeti/pull/71710) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (29) | 2026.12.27 · [30 秒差距内的 Gaia 恒星：W4 通量上限与 Ross 888 在不同时期的邻星判定](https://seticommons.org/contributions/478) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## 研究札记
 
-### 时间对得上，亮光来自哪里？
+### 多绕一圈，为什么解不变？
 
-在 SN 1987A 信标搜索中，TESS 在恒星 TIC 220404759 周围的测光孔径内记录到一次突然增亮，幅度为 1.663%。这次增亮与预测的响应时刻只相差 0.0168 个标准差。从峰值时的图像中减去参考图像，可以看到一条从图像边缘斜伸向恒星的亮痕。扣除星像和指向变化后，最强的残差仍是局部噪声的 61 倍。这条亮痕的形状与粒子穿过探测器留下的轨迹相符。把五颗星各自的时间窗口移到曝光时长相近的其他时段，约 70% 的组合也能得到至少同样强的峰值聚集。
+设复矩阵 A 的特征值为 −2 和 2，B 的唯一特征值为 0。任何包含 −2 和 2 的圆盘都包含它们的中点 0。要只围住 A 的特征值，可以分别以 −2 和 2 为圆心，沿半径为 1 的圆逆时针各走一圈。沿这两条圆周对 (zI−A)⁻¹C(zI−B)⁻¹ 积分，把结果相加再除以 2πi，就得到 AX−XB=C 的唯一解 X。再沿以 0 为圆心、半径为 4 的圆逆时针走一圈，三个特征值的绕数都增加了 1。为什么积分结果不变？只要回路避开两组特征值，且在 A、B 各自的谱上绕数分别恒为 j、k，归一化积分就满足 AX−XB=(j−k)C。绕数从 (1,0) 变成 (2,1)，差仍为 1，解也就相同。
 
-**[SETI Commons](https://seticommons.org/contributions/401)** · [独立复核通过](https://seticommons.org/api/v1/contributions/401)　·　[全部 8 篇 →](archive/notes.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71710)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116)　·　[全部 9 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 

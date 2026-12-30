@@ -4,15 +4,15 @@
 
 30 merged PRs · 1 standards review · Dates in UTC
 
-[Merged contributions](#merged-contributions) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Linear algebra](#linear-algebra) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
 
-## Merged contributions
+## Linear algebra
 
 PR merged into main · AI-assisted
 
 | 2026 | Title | Merge |
 | :--- | :--- | :--- |
-| 12.30 | [solve the Sylvester equation on general separating cycles](https://github.com/TauCetiProject/TauCeti/pull/71710 "Pull request · feat: solve the Sylvester equation on general separating cycles") | [#71710](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116 "Merge") |
+| 12.30 | [Solving the Sylvester equation with a winding number difference of one](https://github.com/TauCetiProject/TauCeti/pull/71710 "Pull request · feat: solve the Sylvester equation on general separating cycles") | [#71710](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116 "Merge") |
 
 ## Numerical methods
 
