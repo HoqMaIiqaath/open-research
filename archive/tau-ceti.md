@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-29 项合入 · 1 份审校 · 日期按 UTC 记录
+30 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+[合入记录](#合入记录) · [数值计算](#数值计算) · [系统与控制](#系统与控制) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+
+## 合入记录
+
+PR 已合入主分支 · AI 辅助
+
+| 2026 | 题目 | 合入 |
+| :--- | :--- | :--- |
+| 12.30 | [solve the Sylvester equation on general separating cycles](https://github.com/TauCetiProject/TauCeti/pull/71710 "PR · feat: solve the Sylvester equation on general separating cycles") | [#71710](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116 "合入记录") |
 
 ## 数值计算
 

@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-30",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116",
+    "id": "tau-pr:71710",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: solve the Sylvester equation on general separating cycles",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71710"
+  },
+  {
     "date": "2026-12-29",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601",
     "id": "tau-pr:71566",
