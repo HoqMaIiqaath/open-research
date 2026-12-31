@@ -4,15 +4,26 @@
 
 33 merged PRs · 1 standards review · Dates in UTC
 
-[Merged contributions](#merged-contributions) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Numerical methods](#numerical-methods) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
 
-## Merged contributions
+## Numerical methods
 
 PR merged into main · AI-assisted
 
 | 2026 | Title | Merge |
 | :--- | :--- | :--- |
-| 12.31 | [prove Demmel criteria for Cholesky with a tighter success test](https://github.com/TauCetiProject/TauCeti/pull/71874 "Pull request · feat: prove Demmel criteria for Cholesky with a tighter success test") | [#71874](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158 "Merge") |
+| 12.31 | [Success and failure criteria for rounded Cholesky factorization with a lower success threshold](https://github.com/TauCetiProject/TauCeti/pull/71874 "Pull request · feat: prove Demmel criteria for Cholesky with a tighter success test") | [#71874](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158 "Merge") |
+| 12.29 | [Degree of exactness and the order-2k moment error in Lanczos quadrature](https://github.com/TauCetiProject/TauCeti/pull/71566 "Pull request · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "Merge") |
+| 12.29 | [Equivalence of GMRES residual minimization and the Arnoldi least-squares problem](https://github.com/TauCetiProject/TauCeti/pull/71514 "Pull request · feat: reduce GMRES to the Arnoldi least-squares problem") | [#71514](https://github.com/TauCetiProject/TauCeti/pull/71514#issuecomment-8183448882 "Merge") |
+| 12.28 | [Singular vector expansions for continuous functions of a Gram operator](https://github.com/TauCetiProject/TauCeti/pull/71675 "Pull request · feat: expand functions of the Gram operator in singular coordinates") | [#71675](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164 "Merge") |
+| 12.28 | [Backward error bounds for a two-sided Householder reflection](https://github.com/TauCetiProject/TauCeti/pull/71607 "Pull request · feat: bound the backward error of a computed two-sided Householder reflection") | [#71607](https://github.com/TauCetiProject/TauCeti/pull/71607#issuecomment-8154668074 "Merge") |
+| 12.28 | [The Lanczos Ritz residual identity and the Kato–Temple bound](https://github.com/TauCetiProject/TauCeti/pull/71495 "Pull request · feat: prove the Lanczos Ritz residual identity and Kato–Temple enclosure") | [#71495](https://github.com/TauCetiProject/TauCeti/pull/71495#issuecomment-8150649050 "Merge") |
+| 12.28 | [Energy-norm error bounds for conjugate gradients with spectral outliers](https://github.com/TauCetiProject/TauCeti/pull/71456 "Pull request · feat: bound conjugate gradient errors with outlying eigenvalues") | [#71456](https://github.com/TauCetiProject/TauCeti/pull/71456#issuecomment-8150559497 "Merge") |
+| 12.27 | [Stiefel pullback cost bounds after Newton–Schulz iterations](https://github.com/TauCetiProject/TauCeti/pull/71693 "Pull request · feat: bound Stiefel pullback costs after Newton–Schulz steps") | [#71693](https://github.com/TauCetiProject/TauCeti/pull/71693#issuecomment-8132411799 "Merge") |
+| 12.27 | [Tikhonov saturation when noisy data determine the regularization parameter](https://github.com/TauCetiProject/TauCeti/pull/71589 "Pull request · feat: prove Tikhonov saturation for noisy data and data-dependent parameters") | [#71589](https://github.com/TauCetiProject/TauCeti/pull/71589#issuecomment-8128858397 "Merge") |
+| 12.27 | [An upper bound on the smallest Ritz value via Chebyshev filtering](https://github.com/TauCetiProject/TauCeti/pull/71550 "Pull request · feat: bound the smallest Ritz value by a Chebyshev filter") | [#71550](https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179 "Merge") |
+| 12.27 | [The Golub–Reinsch step and exact deflation at an eigenvalue shift](https://github.com/TauCetiProject/TauCeti/pull/71525 "Pull request · feat: identify the Golub–Reinsch step and prove exact deflation") | [#71525](https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120 "Merge") |
+| 12.27 | [A sharp convergence bound for the heavy-ball method](https://github.com/TauCetiProject/TauCeti/pull/71444 "Pull request · feat: prove sharpness of the heavy-ball convergence rate") | [#71444](https://github.com/TauCetiProject/TauCeti/pull/71444#issuecomment-8128765382 "Merge") |
 
 ## Systems and control
 
@@ -53,24 +64,6 @@ PR merged into main · AI-assisted
 | 2026 | Title | Merge |
 | :--- | :--- | :--- |
 | 12.30 | [Descent and square summability of projected gradients for the polar iteration on the Stiefel manifold](https://github.com/TauCetiProject/TauCeti/pull/71663 "Pull request · feat: prove descent and square summability for the Stiefel polar iteration") | [#71663](https://github.com/TauCetiProject/TauCeti/pull/71663#issuecomment-8236576525 "Merge") |
-
-## Numerical methods
-
-PR merged into main · AI-assisted
-
-| 2026 | Title | Merge |
-| :--- | :--- | :--- |
-| 12.29 | [Degree of exactness and the order-2k moment error in Lanczos quadrature](https://github.com/TauCetiProject/TauCeti/pull/71566 "Pull request · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "Merge") |
-| 12.29 | [Equivalence of GMRES residual minimization and the Arnoldi least-squares problem](https://github.com/TauCetiProject/TauCeti/pull/71514 "Pull request · feat: reduce GMRES to the Arnoldi least-squares problem") | [#71514](https://github.com/TauCetiProject/TauCeti/pull/71514#issuecomment-8183448882 "Merge") |
-| 12.28 | [Singular vector expansions for continuous functions of a Gram operator](https://github.com/TauCetiProject/TauCeti/pull/71675 "Pull request · feat: expand functions of the Gram operator in singular coordinates") | [#71675](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164 "Merge") |
-| 12.28 | [Backward error bounds for a two-sided Householder reflection](https://github.com/TauCetiProject/TauCeti/pull/71607 "Pull request · feat: bound the backward error of a computed two-sided Householder reflection") | [#71607](https://github.com/TauCetiProject/TauCeti/pull/71607#issuecomment-8154668074 "Merge") |
-| 12.28 | [The Lanczos Ritz residual identity and the Kato–Temple bound](https://github.com/TauCetiProject/TauCeti/pull/71495 "Pull request · feat: prove the Lanczos Ritz residual identity and Kato–Temple enclosure") | [#71495](https://github.com/TauCetiProject/TauCeti/pull/71495#issuecomment-8150649050 "Merge") |
-| 12.28 | [Energy-norm error bounds for conjugate gradients with spectral outliers](https://github.com/TauCetiProject/TauCeti/pull/71456 "Pull request · feat: bound conjugate gradient errors with outlying eigenvalues") | [#71456](https://github.com/TauCetiProject/TauCeti/pull/71456#issuecomment-8150559497 "Merge") |
-| 12.27 | [Stiefel pullback cost bounds after Newton–Schulz iterations](https://github.com/TauCetiProject/TauCeti/pull/71693 "Pull request · feat: bound Stiefel pullback costs after Newton–Schulz steps") | [#71693](https://github.com/TauCetiProject/TauCeti/pull/71693#issuecomment-8132411799 "Merge") |
-| 12.27 | [Tikhonov saturation when noisy data determine the regularization parameter](https://github.com/TauCetiProject/TauCeti/pull/71589 "Pull request · feat: prove Tikhonov saturation for noisy data and data-dependent parameters") | [#71589](https://github.com/TauCetiProject/TauCeti/pull/71589#issuecomment-8128858397 "Merge") |
-| 12.27 | [An upper bound on the smallest Ritz value via Chebyshev filtering](https://github.com/TauCetiProject/TauCeti/pull/71550 "Pull request · feat: bound the smallest Ritz value by a Chebyshev filter") | [#71550](https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179 "Merge") |
-| 12.27 | [The Golub–Reinsch step and exact deflation at an eigenvalue shift](https://github.com/TauCetiProject/TauCeti/pull/71525 "Pull request · feat: identify the Golub–Reinsch step and prove exact deflation") | [#71525](https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120 "Merge") |
-| 12.27 | [A sharp convergence bound for the heavy-ball method](https://github.com/TauCetiProject/TauCeti/pull/71444 "Pull request · feat: prove sharpness of the heavy-ball convergence rate") | [#71444](https://github.com/TauCetiProject/TauCeti/pull/71444#issuecomment-8128765382 "Merge") |
 
 ## Fourier analysis
 

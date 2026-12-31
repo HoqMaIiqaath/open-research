@@ -4,17 +4,17 @@
 
 | Project | Latest entry |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (34) | 2026.12.31 · [prove Demmel criteria for Cholesky with a tighter success test](https://github.com/TauCetiProject/TauCeti/pull/71874) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (34) | 2026.12.31 · [Success and failure criteria for rounded Cholesky factorization with a lower success threshold](https://github.com/TauCetiProject/TauCeti/pull/71874) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.en.md)** (29) | 2026.12.27 · [Gaia stars within 30 pc: W4 flux limits and the changing neighbour flag for Ross 888](https://seticommons.org/contributions/478) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.en.md)** (22) | 2026.12.13 · [PSM for MOD q: a √q lower bound on the largest local alphabet](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## Research notes
 
-### If the first two terms are 1 and 2, must the third be 4?
+### What changes when the Cholesky threshold drops from 1/4 to 1/5?
 
-Two terms do not determine an arbitrary sequence. But the Markov parameters of a one-dimensional real linear system have the form CAᵏB. From CB = 1 and CAB = 2 we get A = 2, so the next terms must be 4, 8, 16, and so on. Both B = C = 1 and B = 2, C = 1/2 give this sequence. More generally, take the first s + t matrices over a field and form the s by t block Hankel matrix. Suppose its rank is at most r and adding either the next block row or the next block column leaves the rank unchanged. If s + t ≥ 2r, an r-dimensional realization exists and all such realizations give the same infinite sequence. The system matrices need not be unique.
+Consider a real symmetric 2 by 2 matrix with ones on the diagonal and 7/9 in both off-diagonal entries. Its smallest eigenvalue is 1 − 7/9 = 2/9. With unit roundoff u = 1/30, we have γ = 3u/(1 − 3u) = 1/9. The earlier test requires the smallest eigenvalue to exceed 2γ/(1 − γ) = 1/4, so it gives no verdict here. Keeping the sign of the diagonal error and taking absolute values only for the off-diagonal terms lowers the threshold to 2γ/(1 + γ) = 1/5. Since 2/9 &gt; 1/5, the new test guarantees a positive argument at every square root in the rounded Cholesky factorization.
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71745)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71745#issuecomment-8231238173)　·　[All notes (10) →](archive/notes.en.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71874)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158)　·　[All notes (11) →](archive/notes.en.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="The background galaxy’s share of the light rises from 24.4% to 85.9%">
 
