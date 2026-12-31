@@ -4,7 +4,7 @@
 
 34 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[数值计算](#数值计算) · [合入记录](#合入记录) · [系统与控制](#系统与控制) · [线性代数](#线性代数) · [优化](#优化) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+[数值计算](#数值计算) · [系统与控制](#系统与控制) · [线性代数](#线性代数) · [优化](#优化) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
 
 ## 数值计算
 
@@ -13,6 +13,7 @@ PR 已合入主分支 · AI 辅助
 | 2026 | 题目 | 合入 |
 | :--- | :--- | :--- |
 | 12.31 | [舍入误差下 Cholesky 分解的成败判据与更低的成功阈值](https://github.com/TauCetiProject/TauCeti/pull/71874 "PR · feat: prove Demmel criteria for Cholesky with a tighter success test") | [#71874](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158 "合入记录") |
+| 12.31 | [矩阵指数的 Padé 缩放平方法：相对后向误差上界](https://github.com/TauCetiProject/TauCeti/pull/71812 "PR · feat: bound the backward error of Padé scaling and squaring") | [#71812](https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439 "合入记录") |
 | 12.29 | [Lanczos 求积的精确次数与第 2k 阶矩误差](https://github.com/TauCetiProject/TauCeti/pull/71566 "PR · feat: determine the exact degree of the Lanczos moment rule") | [#71566](https://github.com/TauCetiProject/TauCeti/pull/71566#issuecomment-8182854601 "合入记录") |
 | 12.29 | [GMRES 残差最小化与 Arnoldi 最小二乘问题的等价性](https://github.com/TauCetiProject/TauCeti/pull/71514 "PR · feat: reduce GMRES to the Arnoldi least-squares problem") | [#71514](https://github.com/TauCetiProject/TauCeti/pull/71514#issuecomment-8183448882 "合入记录") |
 | 12.28 | [用奇异向量展开格拉姆算子的连续函数](https://github.com/TauCetiProject/TauCeti/pull/71675 "PR · feat: expand functions of the Gram operator in singular coordinates") | [#71675](https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164 "合入记录") |
@@ -24,14 +25,6 @@ PR 已合入主分支 · AI 辅助
 | 12.27 | [用切比雪夫滤波估计最小 Ritz 值的上界](https://github.com/TauCetiProject/TauCeti/pull/71550 "PR · feat: bound the smallest Ritz value by a Chebyshev filter") | [#71550](https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179 "合入记录") |
 | 12.27 | [Golub–Reinsch 迭代与特征值移位下的精确降阶](https://github.com/TauCetiProject/TauCeti/pull/71525 "PR · feat: identify the Golub–Reinsch step and prove exact deflation") | [#71525](https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120 "合入记录") |
 | 12.27 | [重球法收敛速率上界的可达性](https://github.com/TauCetiProject/TauCeti/pull/71444 "PR · feat: prove sharpness of the heavy-ball convergence rate") | [#71444](https://github.com/TauCetiProject/TauCeti/pull/71444#issuecomment-8128765382 "合入记录") |
-
-## 合入记录
-
-PR 已合入主分支 · AI 辅助
-
-| 2026 | 题目 | 合入 |
-| :--- | :--- | :--- |
-| 12.31 | [bound the backward error of Padé scaling and squaring](https://github.com/TauCetiProject/TauCeti/pull/71812 "PR · feat: bound the backward error of Padé scaling and squaring") | [#71812](https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439 "合入记录") |
 
 ## 系统与控制
 

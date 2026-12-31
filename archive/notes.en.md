@@ -4,6 +4,12 @@
 
 Dates refer to the original records (UTC).
 
+## Estimating the backward error from one eighth of the matrix
+
+For a 4 by 4 matrix A, set X = A/8, approximate its exponential with the diagonal Padé approximant of order three, then square the result three times. How much would A have to change for this approximation to be the exact exponential of the perturbed matrix? Taking absolute values of the Taylor coefficients of the residual exp(−z)r₃(z) − 1 and summing the resulting series at θ = ‖X‖ gives F ≈ 7.582 × 10⁻⁹. Since F &lt; 1, the theorem bounds the relative backward error by −log(1 − F)/θ ≈ 2.115 × 10⁻⁸. A calculation at 100-digit precision gave a relative backward error of about 1.411 × 10⁻⁸, roughly two thirds of the bound.
+
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71812)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439) · 2026-12-31
+
 ## Are 127 recoveries out of 128 enough to establish 95% recovery?
 
 On the LHS 1140 b track, 127 of 128 held-out injections passed the search cuts at a nominal power of 15.54 W. Taken alone, the trial gives a one-sided 95% lower confidence bound of 96.35% for recovery. Covering both tracks at all four powers at once lowers that bound to 94.53% after adjustment for eight comparisons, below the 95% target. At the same power, all 128 injections on the LHS 1140 c track passed, and the adjusted lower bound was still 96.11%.

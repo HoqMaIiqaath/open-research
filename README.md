@@ -10,11 +10,11 @@
 
 ## 研究札记
 
-### 回收了 127 个模拟信号，能否说回收率超过 95%？
+### 用八分之一的矩阵估计原问题的误差
 
-在 LHS 1140 b 的轨迹上，标称功率为 15.54 W 的 128 个留出注入信号中，有 127 个通过了筛选。单看这一组，回收率的单侧 95% 置信下限为 96.35%。若要同时对两条轨迹、四个功率下的八组结果作出保证，校正后这组的下限降至 94.53%，低于 95% 的目标。同一功率下，LHS 1140 c 的 128 个信号全部通过，校正后的下限仍有 96.11%。这些数字衡量的是模拟信号的回收能力。
+对一个四阶矩阵 A，取 X = A/8，用三阶对角 Padé 逼近计算 X 的指数，再连续平方三次。后向误差问的是：把 A 改动多少，才能让这个近似值恰好等于改动后矩阵的指数？把残差 exp(−z)r₃(z) − 1 的泰勒系数逐项取绝对值，在 θ = ‖X‖ 处求和，得到 F ≈ 7.582 × 10⁻⁹。由于 F &lt; 1，定理给出相对后向误差上界 −log(1 − F)/θ ≈ 2.115 × 10⁻⁸。用 100 位精度计算，得到的相对后向误差约为 1.411 × 10⁻⁸，约占上界的三分之二。
 
-**[SETI Commons](https://seticommons.org/contributions/583)** · [独立复核通过](https://seticommons.org/api/v1/contributions/583)　·　[全部 12 篇 →](archive/notes.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71812)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439)　·　[全部 13 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 
