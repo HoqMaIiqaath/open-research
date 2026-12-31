@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-32 项合入 · 1 份审校 · 日期按 UTC 记录
+33 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[系统与控制](#系统与控制) · [线性代数](#线性代数) · [优化](#优化) · [数值计算](#数值计算) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+[合入记录](#合入记录) · [系统与控制](#系统与控制) · [线性代数](#线性代数) · [优化](#优化) · [数值计算](#数值计算) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+
+## 合入记录
+
+PR 已合入主分支 · AI 辅助
+
+| 2026 | 题目 | 合入 |
+| :--- | :--- | :--- |
+| 12.31 | [prove Demmel criteria for Cholesky with a tighter success test](https://github.com/TauCetiProject/TauCeti/pull/71874 "PR · feat: prove Demmel criteria for Cholesky with a tighter success test") | [#71874](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158 "合入记录") |
 
 ## 系统与控制
 

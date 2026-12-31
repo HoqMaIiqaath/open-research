@@ -1,10 +1,10 @@
 ![Open Research · 数学与天文](archive/figures/open-research.svg)
 
-**中文** · [English](README.en.md) · **84** 条 AI 协作记录 · [JSON](records.json)
+**中文** · [English](README.en.md) · **85** 条 AI 协作记录 · [JSON](records.json)
 
 | 项目目录 | 最近记录 |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (33) | 2026.12.30 · [由秩稳定的分块 Hankel 矩阵唯一延拓给定状态维数的马尔可夫参数序列](https://github.com/TauCetiProject/TauCeti/pull/71745) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (34) | 2026.12.31 · [prove Demmel criteria for Cholesky with a tighter success test](https://github.com/TauCetiProject/TauCeti/pull/71874) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (29) | 2026.12.27 · [30 秒差距内的 Gaia 恒星：W4 通量上限与 Ross 888 在不同时期的邻星判定](https://seticommons.org/contributions/478) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 

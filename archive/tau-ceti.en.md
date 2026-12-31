@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-32 merged PRs · 1 standards review · Dates in UTC
+33 merged PRs · 1 standards review · Dates in UTC
 
-[Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Numerical methods](#numerical-methods) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Merged contributions](#merged-contributions) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Numerical methods](#numerical-methods) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+
+## Merged contributions
+
+PR merged into main · AI-assisted
+
+| 2026 | Title | Merge |
+| :--- | :--- | :--- |
+| 12.31 | [prove Demmel criteria for Cholesky with a tighter success test](https://github.com/TauCetiProject/TauCeti/pull/71874 "Pull request · feat: prove Demmel criteria for Cholesky with a tighter success test") | [#71874](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158 "Merge") |
 
 ## Systems and control
 
