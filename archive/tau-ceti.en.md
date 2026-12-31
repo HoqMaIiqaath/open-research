@@ -2,9 +2,9 @@
 
 # Tau Ceti
 
-33 merged PRs · 1 standards review · Dates in UTC
+34 merged PRs · 1 standards review · Dates in UTC
 
-[Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Numerical methods](#numerical-methods) · [Merged contributions](#merged-contributions) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
 
 ## Numerical methods
 
@@ -24,6 +24,14 @@ PR merged into main · AI-assisted
 | 12.27 | [An upper bound on the smallest Ritz value via Chebyshev filtering](https://github.com/TauCetiProject/TauCeti/pull/71550 "Pull request · feat: bound the smallest Ritz value by a Chebyshev filter") | [#71550](https://github.com/TauCetiProject/TauCeti/pull/71550#issuecomment-8128853179 "Merge") |
 | 12.27 | [The Golub–Reinsch step and exact deflation at an eigenvalue shift](https://github.com/TauCetiProject/TauCeti/pull/71525 "Pull request · feat: identify the Golub–Reinsch step and prove exact deflation") | [#71525](https://github.com/TauCetiProject/TauCeti/pull/71525#issuecomment-8128801120 "Merge") |
 | 12.27 | [A sharp convergence bound for the heavy-ball method](https://github.com/TauCetiProject/TauCeti/pull/71444 "Pull request · feat: prove sharpness of the heavy-ball convergence rate") | [#71444](https://github.com/TauCetiProject/TauCeti/pull/71444#issuecomment-8128765382 "Merge") |
+
+## Merged contributions
+
+PR merged into main · AI-assisted
+
+| 2026 | Title | Merge |
+| :--- | :--- | :--- |
+| 12.31 | [bound the backward error of Padé scaling and squaring](https://github.com/TauCetiProject/TauCeti/pull/71812 "Pull request · feat: bound the backward error of Padé scaling and squaring") | [#71812](https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439 "Merge") |
 
 ## Systems and control
 

@@ -9,6 +9,15 @@
     "url": "https://github.com/TauCetiProject/TauCeti/pull/71874"
   },
   {
+    "date": "2026-12-31",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439",
+    "id": "tau-pr:71812",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: bound the backward error of Padé scaling and squaring",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71812"
+  },
+  {
     "date": "2026-12-30",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71745#issuecomment-8231238173",
     "id": "tau-pr:71745",

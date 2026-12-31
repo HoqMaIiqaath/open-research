@@ -1,10 +1,10 @@
 ![Open Research · Mathematics and astronomy](archive/figures/open-research.svg)
 
-[中文](README.md) · **English** · **87** AI-assisted records · [JSON](records.json)
+[中文](README.md) · **English** · **88** AI-assisted records · [JSON](records.json)
 
 | Project | Latest entry |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (34) | 2026.12.31 · [Success and failure criteria for rounded Cholesky factorization with a lower success threshold](https://github.com/TauCetiProject/TauCeti/pull/71874) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (35) | 2026.12.31 · [Success and failure criteria for rounded Cholesky factorization with a lower success threshold](https://github.com/TauCetiProject/TauCeti/pull/71874) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.en.md)** (31) | 2026.12.29 · [Acceleration simulations for 300 stars: the 90% detection threshold and the noise limit for three axes](https://seticommons.org/contributions/584) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.en.md)** (22) | 2026.12.13 · [PSM for MOD q: a √q lower bound on the largest local alphabet](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 

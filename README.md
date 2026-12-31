@@ -1,10 +1,10 @@
 ![Open Research · 数学与天文](archive/figures/open-research.svg)
 
-**中文** · [English](README.en.md) · **87** 条 AI 协作记录 · [JSON](records.json)
+**中文** · [English](README.en.md) · **88** 条 AI 协作记录 · [JSON](records.json)
 
 | 项目目录 | 最近记录 |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (34) | 2026.12.31 · [舍入误差下 Cholesky 分解的成败判据与更低的成功阈值](https://github.com/TauCetiProject/TauCeti/pull/71874) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (35) | 2026.12.31 · [舍入误差下 Cholesky 分解的成败判据与更低的成功阈值](https://github.com/TauCetiProject/TauCeti/pull/71874) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (31) | 2026.12.29 · [300 颗恒星的加速度模拟：检出率何时跨过 90%，三轴噪声需降到多低？](https://seticommons.org/contributions/584) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
