@@ -4,17 +4,17 @@
 
 | 项目目录 | 最近记录 |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (33) | 2026.12.30 · [recover the unique Markov sequence from a rank-stable Hankel prefix](https://github.com/TauCetiProject/TauCeti/pull/71745) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (33) | 2026.12.30 · [由秩稳定的分块 Hankel 矩阵唯一延拓给定状态维数的马尔可夫参数序列](https://github.com/TauCetiProject/TauCeti/pull/71745) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (29) | 2026.12.27 · [30 秒差距内的 Gaia 恒星：W4 通量上限与 Ross 888 在不同时期的邻星判定](https://seticommons.org/contributions/478) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## 研究札记
 
-### 多绕一圈，为什么解不变？
+### 前两项是 1 和 2，第三项一定是 4 吗？
 
-设复矩阵 A 的特征值为 −2 和 2，B 的唯一特征值为 0。任何包含 −2 和 2 的圆盘都包含它们的中点 0。要只围住 A 的特征值，可以分别以 −2 和 2 为圆心，沿半径为 1 的圆逆时针各走一圈。沿这两条圆周对 (zI−A)⁻¹C(zI−B)⁻¹ 积分，把结果相加再除以 2πi，就得到 AX−XB=C 的唯一解 X。再沿以 0 为圆心、半径为 4 的圆逆时针走一圈，三个特征值的绕数都增加了 1。为什么积分结果不变？只要回路避开两组特征值，且在 A、B 各自的谱上绕数分别恒为 j、k，归一化积分就满足 AX−XB=(j−k)C。绕数从 (1,0) 变成 (2,1)，差仍为 1，解也就相同。
+对任意数列，前两项当然不够。若已知它是实数上一维线性系统的马尔可夫参数序列，第 k 项就有形式 CAᵏB。由 CB = 1 和 CAB = 2 得 A = 2，后续各项只能是 4、8、16…… 取 B = C = 1，或取 B = 2、C = 1/2，都会得到同一序列。一般地，在域上给定前 s + t 个矩阵，若相应的 s × t 分块 Hankel 矩阵的秩不超过 r，单独追加一行块或一列块都不增秩，且 s + t ≥ 2r，那么所有 r 维实现都给出同一条无限序列。唯一的是序列，系统矩阵可以不同。
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71710)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116)　·　[全部 9 篇 →](archive/notes.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71745)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71745#issuecomment-8231238173)　·　[全部 10 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 

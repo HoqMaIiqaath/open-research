@@ -4,6 +4,12 @@
 
 Dates refer to the original records (UTC).
 
+## If the first two terms are 1 and 2, must the third be 4?
+
+Two terms do not determine an arbitrary sequence. But the Markov parameters of a one-dimensional real linear system have the form CAᵏB. From CB = 1 and CAB = 2 we get A = 2, so the next terms must be 4, 8, 16, and so on. Both B = C = 1 and B = 2, C = 1/2 give this sequence. More generally, take the first s + t matrices over a field and form the s by t block Hankel matrix. Suppose its rank is at most r and adding either the next block row or the next block column leaves the rank unchanged. If s + t ≥ 2r, an r-dimensional realization exists and all such realizations give the same infinite sequence. The system matrices need not be unique.
+
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71745)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71745#issuecomment-8231238173) · 2026-12-30
+
 ## Why an extra loop leaves the solution unchanged
 
 Suppose a complex matrix A has eigenvalues −2 and 2, while B has only the eigenvalue 0. Every disk containing −2 and 2 also contains their midpoint, 0. To enclose just the eigenvalues of A, trace two circles of radius 1 counterclockwise, one centered at −2 and the other at 2. Integrate (zI−A)⁻¹C(zI−B)⁻¹ along each circle, add the integrals and divide by 2πi. The result is the unique solution X of AX−XB=C. Now add a counterclockwise circle of radius 4 centered at 0. Why does the answer stay the same? For any cycle avoiding both spectra with constant winding numbers j on the spectrum of A and k on that of B, the normalized integral satisfies AX−XB=(j−k)C. The extra circle changes (1,0) to (2,1). The difference is still one, so the solution is unchanged.
