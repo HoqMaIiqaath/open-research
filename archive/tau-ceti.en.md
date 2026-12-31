@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-30 merged PRs · 1 standards review · Dates in UTC
+31 merged PRs · 1 standards review · Dates in UTC
 
-[Linear algebra](#linear-algebra) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Merged contributions](#merged-contributions) · [Linear algebra](#linear-algebra) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+
+## Merged contributions
+
+PR merged into main · AI-assisted
+
+| 2026 | Title | Merge |
+| :--- | :--- | :--- |
+| 12.30 | [recover the unique Markov sequence from a rank-stable Hankel prefix](https://github.com/TauCetiProject/TauCeti/pull/71745 "Pull request · feat: recover the unique Markov sequence from a rank-stable Hankel prefix") | [#71745](https://github.com/TauCetiProject/TauCeti/pull/71745#issuecomment-8231238173 "Merge") |
 
 ## Linear algebra
 
