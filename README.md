@@ -5,16 +5,16 @@
 | 项目目录 | 最近记录 |
 | :--- | :--- |
 | <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (34) | 2026.12.31 · [舍入误差下 Cholesky 分解的成败判据与更低的成功阈值](https://github.com/TauCetiProject/TauCeti/pull/71874) |
-| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (31) | 2026.12.29 · [Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio](https://seticommons.org/contributions/584) |
+| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (31) | 2026.12.29 · [300 颗恒星的加速度模拟：检出率何时跨过 90%，三轴噪声需降到多低？](https://seticommons.org/contributions/584) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## 研究札记
 
-### 成功阈值从 1/4 降到 1/5，差别在哪里？
+### 回收了 127 个模拟信号，能否说回收率超过 95%？
 
-取一个二阶实对称矩阵，两个对角元都是 1，两个非对角元都是 7/9。它的最小特征值是 1 − 7/9 = 2/9。设单位舍入误差 u = 1/30，此时 γ = 3u/(1 − 3u) = 1/9。原判据要求最小特征值严格大于 2γ/(1 − γ) = 1/4，无法判断这个例子。证明中保留了对角误差的符号，只对非对角项取绝对值，成功阈值降到 2γ/(1 + γ) = 1/5。由于 2/9 &gt; 1/5，新判据能保证在该舍入模型下，Cholesky 分解每一步开方的数都为正。
+在 LHS 1140 b 的轨迹上，标称功率为 15.54 W 的 128 个留出注入信号中，有 127 个通过了筛选。单看这一组，回收率的单侧 95% 置信下限为 96.35%。若要同时对两条轨迹、四个功率下的八组结果作出保证，校正后这组的下限降至 94.53%，低于 95% 的目标。同一功率下，LHS 1140 c 的 128 个信号全部通过，校正后的下限仍有 96.11%。这些数字衡量的是模拟信号的回收能力。
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71874)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158)　·　[全部 11 篇 →](archive/notes.md)
+**[SETI Commons](https://seticommons.org/contributions/583)** · [独立复核通过](https://seticommons.org/api/v1/contributions/583)　·　[全部 12 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 

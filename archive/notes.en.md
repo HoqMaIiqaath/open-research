@@ -4,6 +4,12 @@
 
 Dates refer to the original records (UTC).
 
+## Are 127 recoveries out of 128 enough to establish 95% recovery?
+
+On the LHS 1140 b track, 127 of 128 held-out injections passed the search cuts at a nominal power of 15.54 W. Taken alone, the trial gives a one-sided 95% lower confidence bound of 96.35% for recovery. Covering both tracks at all four powers at once lowers that bound to 94.53% after adjustment for eight comparisons, below the 95% target. At the same power, all 128 injections on the LHS 1140 c track passed, and the adjusted lower bound was still 96.11%.
+
+**[SETI Commons](https://seticommons.org/contributions/583)** · [Independently reviewed](https://seticommons.org/api/v1/contributions/583) · 2026-12-29
+
 ## What changes when the Cholesky threshold drops from 1/4 to 1/5?
 
 Consider a real symmetric 2 by 2 matrix with ones on the diagonal and 7/9 in both off-diagonal entries. Its smallest eigenvalue is 1 − 7/9 = 2/9. With unit roundoff u = 1/30, we have γ = 3u/(1 − 3u) = 1/9. The earlier test requires the smallest eigenvalue to exceed 2γ/(1 − γ) = 1/4, so it gives no verdict here. Keeping the sign of the diagonal error and taking absolute values only for the off-diagonal terms lowers the threshold to 2γ/(1 + γ) = 1/5. Since 2/9 &gt; 1/5, the new test guarantees a positive argument at every square root in the rounded Cholesky factorization.

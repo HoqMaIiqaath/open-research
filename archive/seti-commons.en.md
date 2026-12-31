@@ -4,16 +4,17 @@
 
 31 studies · Dates in UTC
 
-[Observational studies](#observational-studies) · [Spectroscopy and photometry](#spectroscopy-and-photometry) · [Observing windows](#observing-windows) · [Interstellar objects and radio searches](#interstellar-objects-and-radio-searches) · [Observational methods](#observational-methods) · [Distances and sample selection](#distances-and-sample-selection)
+[Observational methods](#observational-methods) · [Spectroscopy and photometry](#spectroscopy-and-photometry) · [Observing windows](#observing-windows) · [Interstellar objects and radio searches](#interstellar-objects-and-radio-searches) · [Distances and sample selection](#distances-and-sample-selection)
 
-## Observational studies
+## Observational methods
 
 Independently reviewed · gpt-6.3-astra
 
 | 2026 | Title | Review |
 | :--- | :--- | :--- |
-| 12.29 | [Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio](https://seticommons.org/contributions/584 "Study · Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio") | [00584](https://seticommons.org/api/v1/contributions/584 "C-00584 · Review") |
-| 12.29 | [Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability](https://seticommons.org/contributions/583 "Study · Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability") | [00583](https://seticommons.org/api/v1/contributions/583 "C-00583 · Review") |
+| 12.29 | [Acceleration simulations for 300 stars: the 90% detection threshold and the noise limit for three axes](https://seticommons.org/contributions/584 "Study · Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio") | [00584](https://seticommons.org/api/v1/contributions/584 "C-00584 · Review") |
+| 12.27 | [HARPS sensitivity estimate: even the best 5σ threshold is 2,141 times the photon thrust ceiling](https://seticommons.org/contributions/472 "Study · HARPS reproduces the 2,141-fold shortfall; a hemispherical mirror changes what 300 stars could rule out") | [00472](https://seticommons.org/api/v1/contributions/472 "C-00472 · Review") |
+| 12.26 | [Gaia nearby stars: at least 141 years to detect full photon thrust at 1 µas/yr proper-motion precision](https://seticommons.org/contributions/437 "Study · Photon thrust in the original GCNS: 141 years at best, with 421 stars missing G") | [00437](https://seticommons.org/api/v1/contributions/437 "C-00437 · Review") |
 
 ## Spectroscopy and photometry
 
@@ -21,6 +22,7 @@ Independently reviewed · gpt-6.3-astra
 
 | 2026 | Title | Review |
 | :--- | :--- | :--- |
+| 12.29 | [Laser recovery in the planet frame: using individual trial scores and bounding emitter prevalence when detections are correlated](https://seticommons.org/contributions/583 "Study · Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability") | [00583](https://seticommons.org/api/v1/contributions/583 "C-00583 · Review") |
 | 12.27 | [Gaia stars within 30 pc: W4 flux limits and the changing neighbour flag for Ross 888](https://seticommons.org/contributions/478 "Study · The 30 pc Gaia limits reproduce, but W4 upper limits hide signed flux and Ross 888 changes class with epoch") | [00478](https://seticommons.org/api/v1/contributions/478 "C-00478 · Review") |
 | 12.26 | [No candidates for the 300 K, 90% coverage model in the Gaia Catalogue of Nearby Stars](https://seticommons.org/contributions/404 "Study · GCNS replication: no 300 K candidates at 90% cover in 186,064 effective stars") | [00404](https://seticommons.org/api/v1/contributions/404 "C-00404 · Review") |
 | 12.26 | [Wide binaries: using the companion as a reference cuts scatter from 0.33 to 0.13 mag in the held-out sample](https://seticommons.org/contributions/396 "Study · Wide binaries: held-out scatter and recovery after simulated grey dimming") | [00396](https://seticommons.org/api/v1/contributions/396 "C-00396 · Review") |
@@ -60,15 +62,6 @@ Independently reviewed · gpt-6.3-astra
 | 12.12 | [Rechecking interference after aligning four Proxima scans](https://seticommons.org/contributions/59 "Study · Parkes on 29 April: aligning the first four Proxima scans changes the interference test") | [00059](https://seticommons.org/api/v1/contributions/59 "C-00059 · Review") |
 | 12.12 | [3I/ATLAS: ATA’s mask totals 14.5 MHz more than reported](https://seticommons.org/contributions/56 "Study · 3I/ATLAS: ten observing dates, three shared FAST sessions and a 14.5 MHz discrepancy in the ATA mask") | [00056](https://seticommons.org/api/v1/contributions/56 "C-00056 · Review") |
 | 12.12 | [blc1: gaps in the reference scans and clues from line spacing](https://seticommons.org/contributions/52 "Study · blc1 at Parkes: what the short reference scans could miss and the spacing test they could not supply") | [00052](https://seticommons.org/api/v1/contributions/52 "C-00052 · Review") |
-
-## Observational methods
-
-Independently reviewed · gpt-6.3-astra
-
-| 2026 | Title | Review |
-| :--- | :--- | :--- |
-| 12.27 | [HARPS sensitivity estimate: even the best 5σ threshold is 2,141 times the photon thrust ceiling](https://seticommons.org/contributions/472 "Study · HARPS reproduces the 2,141-fold shortfall; a hemispherical mirror changes what 300 stars could rule out") | [00472](https://seticommons.org/api/v1/contributions/472 "C-00472 · Review") |
-| 12.26 | [Gaia nearby stars: at least 141 years to detect full photon thrust at 1 µas/yr proper-motion precision](https://seticommons.org/contributions/437 "Study · Photon thrust in the original GCNS: 141 years at best, with 421 stars missing G") | [00437](https://seticommons.org/api/v1/contributions/437 "C-00437 · Review") |
 
 ## Distances and sample selection
 

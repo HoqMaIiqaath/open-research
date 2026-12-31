@@ -5,16 +5,16 @@
 | Project | Latest entry |
 | :--- | :--- |
 | <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (34) | 2026.12.31 · [Success and failure criteria for rounded Cholesky factorization with a lower success threshold](https://github.com/TauCetiProject/TauCeti/pull/71874) |
-| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.en.md)** (31) | 2026.12.29 · [Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio](https://seticommons.org/contributions/584) |
+| <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.en.md)** (31) | 2026.12.29 · [Acceleration simulations for 300 stars: the 90% detection threshold and the noise limit for three axes](https://seticommons.org/contributions/584) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.en.md)** (22) | 2026.12.13 · [PSM for MOD q: a √q lower bound on the largest local alphabet](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## Research notes
 
-### What changes when the Cholesky threshold drops from 1/4 to 1/5?
+### Are 127 recoveries out of 128 enough to establish 95% recovery?
 
-Consider a real symmetric 2 by 2 matrix with ones on the diagonal and 7/9 in both off-diagonal entries. Its smallest eigenvalue is 1 − 7/9 = 2/9. With unit roundoff u = 1/30, we have γ = 3u/(1 − 3u) = 1/9. The earlier test requires the smallest eigenvalue to exceed 2γ/(1 − γ) = 1/4, so it gives no verdict here. Keeping the sign of the diagonal error and taking absolute values only for the off-diagonal terms lowers the threshold to 2γ/(1 + γ) = 1/5. Since 2/9 &gt; 1/5, the new test guarantees a positive argument at every square root in the rounded Cholesky factorization.
+On the LHS 1140 b track, 127 of 128 held-out injections passed the search cuts at a nominal power of 15.54 W. Taken alone, the trial gives a one-sided 95% lower confidence bound of 96.35% for recovery. Covering both tracks at all four powers at once lowers that bound to 94.53% after adjustment for eight comparisons, below the 95% target. At the same power, all 128 injections on the LHS 1140 c track passed, and the adjusted lower bound was still 96.11%.
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71874)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158)　·　[All notes (11) →](archive/notes.en.md)
+**[SETI Commons](https://seticommons.org/contributions/583)** · [Independently reviewed](https://seticommons.org/api/v1/contributions/583)　·　[All notes (12) →](archive/notes.en.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="The background galaxy’s share of the light rises from 24.4% to 85.9%">
 

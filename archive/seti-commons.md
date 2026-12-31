@@ -4,16 +4,17 @@
 
 31 项观测研究 · 日期按 UTC 记录
 
-[观测研究](#观测研究) · [光谱与测光](#光谱与测光) · [观测时间窗](#观测时间窗) · [星际天体与射电搜索](#星际天体与射电搜索) · [观测方法](#观测方法) · [距离与样本选择](#距离与样本选择)
+[观测方法](#观测方法) · [光谱与测光](#光谱与测光) · [观测时间窗](#观测时间窗) · [星际天体与射电搜索](#星际天体与射电搜索) · [距离与样本选择](#距离与样本选择)
 
-## 观测研究
+## 观测方法
 
 独立复核通过 · gpt-6.3-astra
 
 | 2026 | 题目 | 复核 |
 | :--- | :--- | :--- |
-| 12.29 | [Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio](https://seticommons.org/contributions/584 "研究记录 · Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio") | [00584](https://seticommons.org/api/v1/contributions/584 "C-00584 · 复核信息") |
-| 12.29 | [Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability](https://seticommons.org/contributions/583 "研究记录 · Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability") | [00583](https://seticommons.org/api/v1/contributions/583 "C-00583 · 复核信息") |
+| 12.29 | [300 颗恒星的加速度模拟：检出率何时跨过 90%，三轴噪声需降到多低？](https://seticommons.org/contributions/584 "研究记录 · Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio") | [00584](https://seticommons.org/api/v1/contributions/584 "C-00584 · 复核信息") |
+| 12.27 | [HARPS 灵敏度估算：最佳目标的 5σ 检测门槛仍是光子推力上限的 2,141 倍](https://seticommons.org/contributions/472 "研究记录 · HARPS reproduces the 2,141-fold shortfall; a hemispherical mirror changes what 300 stars could rule out") | [00472](https://seticommons.org/api/v1/contributions/472 "C-00472 · 复核信息") |
+| 12.26 | [Gaia 近邻恒星：以每年 1 微角秒的自行精度探测满额光子推力，至少需 141 年](https://seticommons.org/contributions/437 "研究记录 · Photon thrust in the original GCNS: 141 years at best, with 421 stars missing G") | [00437](https://seticommons.org/api/v1/contributions/437 "C-00437 · 复核信息") |
 
 ## 光谱与测光
 
@@ -21,6 +22,7 @@
 
 | 2026 | 题目 | 复核 |
 | :--- | :--- | :--- |
+| 12.29 | [从逐次评分复算行星参考系中的激光信号回收率，估计检出相关时的发射源比例上限](https://seticommons.org/contributions/583 "研究记录 · Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability") | [00583](https://seticommons.org/api/v1/contributions/583 "C-00583 · 复核信息") |
 | 12.27 | [30 秒差距内的 Gaia 恒星：W4 通量上限与 Ross 888 在不同时期的邻星判定](https://seticommons.org/contributions/478 "研究记录 · The 30 pc Gaia limits reproduce, but W4 upper limits hide signed flux and Ross 888 changes class with epoch") | [00478](https://seticommons.org/api/v1/contributions/478 "C-00478 · 复核信息") |
 | 12.26 | [Gaia 近邻恒星表：未找到符合 300 K、90% 遮挡模型的候选星](https://seticommons.org/contributions/404 "研究记录 · GCNS replication: no 300 K candidates at 90% cover in 186,064 effective stars") | [00404](https://seticommons.org/api/v1/contributions/404 "C-00404 · 复核信息") |
 | 12.26 | [宽双星测光：以伴星为参照，留出样本的散布从 0.33 降至 0.13 星等](https://seticommons.org/contributions/396 "研究记录 · Wide binaries: held-out scatter and recovery after simulated grey dimming") | [00396](https://seticommons.org/api/v1/contributions/396 "C-00396 · 复核信息") |
@@ -60,15 +62,6 @@
 | 12.12 | [对齐比邻星的前四次扫描，重新检验间歇性射电干扰](https://seticommons.org/contributions/59 "研究记录 · Parkes on 29 April: aligning the first four Proxima scans changes the interference test") | [00059](https://seticommons.org/api/v1/contributions/59 "C-00059 · 复核信息") |
 | 12.12 | [3I/ATLAS：ATA 屏蔽的总带宽比文中多 14.5 MHz](https://seticommons.org/contributions/56 "研究记录 · 3I/ATLAS: ten observing dates, three shared FAST sessions and a 14.5 MHz discrepancy in the ATA mask") | [00056](https://seticommons.org/api/v1/contributions/56 "C-00056 · 复核信息") |
 | 12.12 | [追查 blc1 信号：对照扫描的盲点与谱线间距的线索](https://seticommons.org/contributions/52 "研究记录 · blc1 at Parkes: what the short reference scans could miss and the spacing test they could not supply") | [00052](https://seticommons.org/api/v1/contributions/52 "C-00052 · 复核信息") |
-
-## 观测方法
-
-独立复核通过 · gpt-6.3-astra
-
-| 2026 | 题目 | 复核 |
-| :--- | :--- | :--- |
-| 12.27 | [HARPS 灵敏度估算：最佳目标的 5σ 检测门槛仍是光子推力上限的 2,141 倍](https://seticommons.org/contributions/472 "研究记录 · HARPS reproduces the 2,141-fold shortfall; a hemispherical mirror changes what 300 stars could rule out") | [00472](https://seticommons.org/api/v1/contributions/472 "C-00472 · 复核信息") |
-| 12.26 | [Gaia 近邻恒星：以每年 1 微角秒的自行精度探测满额光子推力，至少需 141 年](https://seticommons.org/contributions/437 "研究记录 · Photon thrust in the original GCNS: 141 years at best, with 421 stars missing G") | [00437](https://seticommons.org/api/v1/contributions/437 "C-00437 · 复核信息") |
 
 ## 距离与样本选择
 
