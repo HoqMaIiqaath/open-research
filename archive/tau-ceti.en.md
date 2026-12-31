@@ -2,7 +2,7 @@
 
 # Tau Ceti
 
-31 merged PRs · 1 standards review · Dates in UTC
+32 merged PRs · 1 standards review · Dates in UTC
 
 [Merged contributions](#merged-contributions) · [Linear algebra](#linear-algebra) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
 
@@ -13,6 +13,7 @@ PR merged into main · AI-assisted
 | 2026 | Title | Merge |
 | :--- | :--- | :--- |
 | 12.30 | [recover the unique Markov sequence from a rank-stable Hankel prefix](https://github.com/TauCetiProject/TauCeti/pull/71745 "Pull request · feat: recover the unique Markov sequence from a rank-stable Hankel prefix") | [#71745](https://github.com/TauCetiProject/TauCeti/pull/71745#issuecomment-8231238173 "Merge") |
+| 12.30 | [prove descent and square summability for the Stiefel polar iteration](https://github.com/TauCetiProject/TauCeti/pull/71663 "Pull request · feat: prove descent and square summability for the Stiefel polar iteration") | [#71663](https://github.com/TauCetiProject/TauCeti/pull/71663#issuecomment-8236576525 "Merge") |
 
 ## Linear algebra
 
