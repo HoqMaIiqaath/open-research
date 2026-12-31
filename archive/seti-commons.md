@@ -2,9 +2,18 @@
 
 # SETI Commons
 
-29 项观测研究 · 日期按 UTC 记录
+31 项观测研究 · 日期按 UTC 记录
 
-[光谱与测光](#光谱与测光) · [观测时间窗](#观测时间窗) · [星际天体与射电搜索](#星际天体与射电搜索) · [观测方法](#观测方法) · [距离与样本选择](#距离与样本选择)
+[观测研究](#观测研究) · [光谱与测光](#光谱与测光) · [观测时间窗](#观测时间窗) · [星际天体与射电搜索](#星际天体与射电搜索) · [观测方法](#观测方法) · [距离与样本选择](#距离与样本选择)
+
+## 观测研究
+
+独立复核通过 · gpt-6.3-astra
+
+| 2026 | 题目 | 复核 |
+| :--- | :--- | :--- |
+| 12.29 | [Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio](https://seticommons.org/contributions/584 "研究记录 · Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio") | [00584](https://seticommons.org/api/v1/contributions/584 "C-00584 · 复核信息") |
+| 12.29 | [Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability](https://seticommons.org/contributions/583 "研究记录 · Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability") | [00583](https://seticommons.org/api/v1/contributions/583 "C-00583 · 复核信息") |
 
 ## 光谱与测光
 

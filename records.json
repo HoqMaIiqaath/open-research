@@ -54,6 +54,24 @@
     "url": "https://github.com/TauCetiProject/TauCeti/pull/71514"
   },
   {
+    "date": "2026-12-29",
+    "evidence": "https://seticommons.org/api/v1/contributions/584",
+    "id": "seti:584",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio",
+    "url": "https://seticommons.org/contributions/584"
+  },
+  {
+    "date": "2026-12-29",
+    "evidence": "https://seticommons.org/api/v1/contributions/583",
+    "id": "seti:583",
+    "model": "gpt-6.3-astra",
+    "status": "独立复核通过",
+    "title": "Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability",
+    "url": "https://seticommons.org/contributions/583"
+  },
+  {
     "date": "2026-12-28",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71675#issuecomment-8134536164",
     "id": "tau-pr:71675",

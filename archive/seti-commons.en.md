@@ -2,9 +2,18 @@
 
 # SETI Commons
 
-29 studies · Dates in UTC
+31 studies · Dates in UTC
 
-[Spectroscopy and photometry](#spectroscopy-and-photometry) · [Observing windows](#observing-windows) · [Interstellar objects and radio searches](#interstellar-objects-and-radio-searches) · [Observational methods](#observational-methods) · [Distances and sample selection](#distances-and-sample-selection)
+[Observational studies](#observational-studies) · [Spectroscopy and photometry](#spectroscopy-and-photometry) · [Observing windows](#observing-windows) · [Interstellar objects and radio searches](#interstellar-objects-and-radio-searches) · [Observational methods](#observational-methods) · [Distances and sample selection](#distances-and-sample-selection)
+
+## Observational studies
+
+Independently reviewed · gpt-6.3-astra
+
+| 2026 | Title | Review |
+| :--- | :--- | :--- |
+| 12.29 | [Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio](https://seticommons.org/contributions/584 "Study · Replicating the 300-star acceleration tests: a borderline detection crossing and an ideal noise requirement from the likelihood ratio") | [00584](https://seticommons.org/api/v1/contributions/584 "C-00584 · Review") |
+| 12.29 | [Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability](https://seticommons.org/contributions/583 "Study · Planet-frame laser recovery: all ten C-00488 statistics from individual scores, with a bound for dependent detectability") | [00583](https://seticommons.org/api/v1/contributions/583 "C-00583 · Review") |
 
 ## Spectroscopy and photometry
 
