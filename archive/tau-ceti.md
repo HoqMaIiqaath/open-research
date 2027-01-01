@@ -4,15 +4,16 @@
 
 35 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[合入记录](#合入记录) · [数值计算](#数值计算) · [系统与控制](#系统与控制) · [线性代数](#线性代数) · [优化](#优化) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+[线性代数](#线性代数) · [数值计算](#数值计算) · [系统与控制](#系统与控制) · [优化](#优化) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
 
-## 合入记录
+## 线性代数
 
 PR 已合入主分支 · AI 辅助
 
-| 2027 | 题目 | 合入 |
+| 日期 | 题目 | 合入 |
 | :--- | :--- | :--- |
-| 01.01 | [characterize unreduced Hessenberg forms by Krylov rank](https://github.com/TauCetiProject/TauCeti/pull/71533 "PR · feat: characterize unreduced Hessenberg forms by Krylov rank") | [#71533](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166 "合入记录") |
+| 2027-01-01 | [上 Hessenberg 矩阵的 Krylov 满秩判据与 Arnoldi 基的相位唯一性](https://github.com/TauCetiProject/TauCeti/pull/71533 "PR · feat: characterize unreduced Hessenberg forms by Krylov rank") | [#71533](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166 "合入记录") |
+| 2026-12-30 | [用绕数相差一的积分回路求解 Sylvester 方程](https://github.com/TauCetiProject/TauCeti/pull/71710 "PR · feat: solve the Sylvester equation on general separating cycles") | [#71710](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116 "合入记录") |
 
 ## 数值计算
 
@@ -57,14 +58,6 @@ PR 已合入主分支 · AI 辅助
 | 12.13 | [任意域上多输入系统的可控性与极点配置](https://github.com/TauCetiProject/TauCeti/pull/59028 "PR · feat: prove multi-input pole placement over any field") | [#59028](https://github.com/TauCetiProject/TauCeti/pull/59028#issuecomment-7674936032 "合入记录") |
 | 12.13 | [有限正时间内可控性的格拉姆矩阵判据](https://github.com/TauCetiProject/TauCeti/pull/59024 "PR · feat: characterize controllability by the finite-time Gramian") | [#59024](https://github.com/TauCetiProject/TauCeti/pull/59024#issuecomment-7668061506 "合入记录") |
 | 12.13 | [用矩阵指数的衰减判定 Hurwitz 稳定性](https://github.com/TauCetiProject/TauCeti/pull/59012 "PR · feat: characterize Hurwitz stability by decay of the matrix exponential") | [#59012](https://github.com/TauCetiProject/TauCeti/pull/59012#issuecomment-7682462104 "合入记录") |
-
-## 线性代数
-
-PR 已合入主分支 · AI 辅助
-
-| 2026 | 题目 | 合入 |
-| :--- | :--- | :--- |
-| 12.30 | [用绕数相差一的积分回路求解 Sylvester 方程](https://github.com/TauCetiProject/TauCeti/pull/71710 "PR · feat: solve the Sylvester equation on general separating cycles") | [#71710](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116 "合入记录") |
 
 ## 优化
 

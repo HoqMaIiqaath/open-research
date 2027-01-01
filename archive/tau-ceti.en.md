@@ -4,15 +4,16 @@
 
 35 merged PRs · 1 standards review · Dates in UTC
 
-[Merged contributions](#merged-contributions) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Linear algebra](#linear-algebra) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Optimization](#optimization) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
 
-## Merged contributions
+## Linear algebra
 
 PR merged into main · AI-assisted
 
-| 2027 | Title | Merge |
+| Date | Title | Merge |
 | :--- | :--- | :--- |
-| 01.01 | [characterize unreduced Hessenberg forms by Krylov rank](https://github.com/TauCetiProject/TauCeti/pull/71533 "Pull request · feat: characterize unreduced Hessenberg forms by Krylov rank") | [#71533](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166 "Merge") |
+| 2027-01-01 | [A Krylov rank test for unreduced Hessenberg form and uniqueness of the Arnoldi basis up to column phases](https://github.com/TauCetiProject/TauCeti/pull/71533 "Pull request · feat: characterize unreduced Hessenberg forms by Krylov rank") | [#71533](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166 "Merge") |
+| 2026-12-30 | [Solving the Sylvester equation with a winding number difference of one](https://github.com/TauCetiProject/TauCeti/pull/71710 "Pull request · feat: solve the Sylvester equation on general separating cycles") | [#71710](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116 "Merge") |
 
 ## Numerical methods
 
@@ -57,14 +58,6 @@ PR merged into main · AI-assisted
 | 12.13 | [Controllability and multi-input pole placement over any field](https://github.com/TauCetiProject/TauCeti/pull/59028 "Pull request · feat: prove multi-input pole placement over any field") | [#59028](https://github.com/TauCetiProject/TauCeti/pull/59028#issuecomment-7674936032 "Merge") |
 | 12.13 | [A Gramian test for controllability over a finite positive horizon](https://github.com/TauCetiProject/TauCeti/pull/59024 "Pull request · feat: characterize controllability by the finite-time Gramian") | [#59024](https://github.com/TauCetiProject/TauCeti/pull/59024#issuecomment-7668061506 "Merge") |
 | 12.13 | [Hurwitz stability via decay of the matrix exponential](https://github.com/TauCetiProject/TauCeti/pull/59012 "Pull request · feat: characterize Hurwitz stability by decay of the matrix exponential") | [#59012](https://github.com/TauCetiProject/TauCeti/pull/59012#issuecomment-7682462104 "Merge") |
-
-## Linear algebra
-
-PR merged into main · AI-assisted
-
-| 2026 | Title | Merge |
-| :--- | :--- | :--- |
-| 12.30 | [Solving the Sylvester equation with a winding number difference of one](https://github.com/TauCetiProject/TauCeti/pull/71710 "Pull request · feat: solve the Sylvester equation on general separating cycles") | [#71710](https://github.com/TauCetiProject/TauCeti/pull/71710#issuecomment-8204098116 "Merge") |
 
 ## Optimization
 

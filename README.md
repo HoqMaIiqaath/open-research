@@ -4,17 +4,17 @@
 
 | 项目目录 | 最近记录 |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (36) | 2027.01.01 · [characterize unreduced Hessenberg forms by Krylov rank](https://github.com/TauCetiProject/TauCeti/pull/71533) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.md)** (36) | 2027.01.01 · [上 Hessenberg 矩阵的 Krylov 满秩判据与 Arnoldi 基的相位唯一性](https://github.com/TauCetiProject/TauCeti/pull/71533) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.md)** (31) | 2026.12.29 · [300 颗恒星的加速度模拟：检出率何时跨过 90%，三轴噪声需降到多低？](https://seticommons.org/contributions/584) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.md)** (22) | 2026.12.13 · [PSM 模 q 判定的消息字母表下界](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## 研究札记
 
-### 用八分之一的矩阵估计原问题的误差
+### 两个非零的次对角元，为什么还会丢掉一列？
 
-对一个四阶矩阵 A，取 X = A/8，用三阶对角 Padé 逼近计算 X 的指数，再连续平方三次。后向误差问的是：把 A 改动多少，才能让这个近似值恰好等于改动后矩阵的指数？把残差 exp(−z)r₃(z) − 1 的泰勒系数逐项取绝对值，在 θ = ‖X‖ 处求和，得到 F ≈ 7.582 × 10⁻⁹。由于 F &lt; 1，定理给出相对后向误差上界 −log(1 − F)/θ ≈ 2.115 × 10⁻⁸。用 100 位精度计算，得到的相对后向误差约为 1.411 × 10⁻⁸，约占上界的三分之二。
+取三阶矩阵 H，主对角线正下方的两个元素都是 2，其余元素都是 0。从第一个坐标向量 e₁ 出发，Krylov 矩阵的三列依次为 e₁、2e₂、4e₃。在整数上，行列式为 8，三列线性无关。换成模 4 运算，两个次对角元仍然非零，第三列却变成了零向量。一般地，上 Hessenberg 矩阵从 e₁ 生成的 Krylov 矩阵是上三角矩阵，对角元依次是 1 和次对角元的累乘积。在整环上，次对角元全非零恰好保证行列式非零。模 4 的例子说明，有零因子时这个判据会失效。
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71812)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439)　·　[全部 13 篇 →](archive/notes.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71533)** · [PR 已合入主分支](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166)　·　[全部 14 篇 →](archive/notes.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="背景星系的光通量占比从 24.4% 升至 85.9%">
 

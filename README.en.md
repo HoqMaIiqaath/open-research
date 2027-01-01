@@ -4,17 +4,17 @@
 
 | Project | Latest entry |
 | :--- | :--- |
-| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (36) | 2027.01.01 · [characterize unreduced Hessenberg forms by Krylov rank](https://github.com/TauCetiProject/TauCeti/pull/71533) |
+| <a name="tau-ceti"></a>**[Tau Ceti](archive/tau-ceti.en.md)** (36) | 2027.01.01 · [A Krylov rank test for unreduced Hessenberg form and uniqueness of the Arnoldi basis up to column phases](https://github.com/TauCetiProject/TauCeti/pull/71533) |
 | <a name="seti-commons"></a>**[SETI Commons](archive/seti-commons.en.md)** (31) | 2026.12.29 · [Acceleration simulations for 300 stars: the 90% detection threshold and the noise limit for three axes](https://seticommons.org/contributions/584) |
 | <a name="prove2me"></a>**[Prove2Me](archive/prove2me.en.md)** (22) | 2026.12.13 · [PSM for MOD q: a √q lower bound on the largest local alphabet](https://prove2.me/submissions/fd788efc-4f09-4421-8013-8acba067908a) |
 
 ## Research notes
 
-### Estimating the backward error from one eighth of the matrix
+### How can two nonzero subdiagonal entries give a zero Krylov column?
 
-For a 4 by 4 matrix A, set X = A/8, approximate its exponential with the diagonal Padé approximant of order three, then square the result three times. How much would A have to change for this approximation to be the exact exponential of the perturbed matrix? Taking absolute values of the Taylor coefficients of the residual exp(−z)r₃(z) − 1 and summing the resulting series at θ = ‖X‖ gives F ≈ 7.582 × 10⁻⁹. Since F &lt; 1, the theorem bounds the relative backward error by −log(1 − F)/θ ≈ 2.115 × 10⁻⁸. A calculation at 100-digit precision gave a relative backward error of about 1.411 × 10⁻⁸, roughly two thirds of the bound.
+Let H be a 3 by 3 matrix with both subdiagonal entries equal to 2 and all other entries zero. Starting from the first coordinate vector e₁ gives the Krylov columns e₁, 2e₂ and 4e₃. Over the integers the determinant is 8, so the columns are linearly independent. Modulo 4, both subdiagonal entries remain nonzero but the third column vanishes. In general, an upper Hessenberg matrix generates an upper triangular Krylov matrix from e₁. Its diagonal starts with 1 and continues with the successive products of the subdiagonal entries. Over an integral domain the determinant is nonzero exactly when all those entries are nonzero. The example shows how zero divisors can break this criterion.
 
-**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71812)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71812#issuecomment-8267663439)　·　[All notes (13) →](archive/notes.en.md)
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71533)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166)　·　[All notes (14) →](archive/notes.en.md)
 
 <img align="right" width="25%" src="archive/figures/flux.svg" alt="The background galaxy’s share of the light rises from 24.4% to 85.9%">
 

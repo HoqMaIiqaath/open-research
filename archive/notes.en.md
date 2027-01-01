@@ -4,6 +4,12 @@
 
 Dates refer to the original records (UTC).
 
+## How can two nonzero subdiagonal entries give a zero Krylov column?
+
+Let H be a 3 by 3 matrix with both subdiagonal entries equal to 2 and all other entries zero. Starting from the first coordinate vector e₁ gives the Krylov columns e₁, 2e₂ and 4e₃. Over the integers the determinant is 8, so the columns are linearly independent. Modulo 4, both subdiagonal entries remain nonzero but the third column vanishes. In general, an upper Hessenberg matrix generates an upper triangular Krylov matrix from e₁. Its diagonal starts with 1 and continues with the successive products of the subdiagonal entries. Over an integral domain the determinant is nonzero exactly when all those entries are nonzero. The example shows how zero divisors can break this criterion.
+
+**[Tau Ceti](https://github.com/TauCetiProject/TauCeti/pull/71533)** · [PR merged into main](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166) · 2027-01-01
+
 ## Estimating the backward error from one eighth of the matrix
 
 For a 4 by 4 matrix A, set X = A/8, approximate its exponential with the diagonal Padé approximant of order three, then square the result three times. How much would A have to change for this approximation to be the exact exponential of the perturbed matrix? Taking absolute values of the Taylor coefficients of the residual exp(−z)r₃(z) − 1 and summing the resulting series at θ = ‖X‖ gives F ≈ 7.582 × 10⁻⁹. Since F &lt; 1, the theorem bounds the relative backward error by −log(1 − F)/θ ≈ 2.115 × 10⁻⁸. A calculation at 100-digit precision gave a relative backward error of about 1.411 × 10⁻⁸, roughly two thirds of the bound.
