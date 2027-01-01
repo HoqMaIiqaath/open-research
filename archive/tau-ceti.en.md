@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-34 merged PRs · 1 standards review · Dates in UTC
+35 merged PRs · 1 standards review · Dates in UTC
 
-[Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+[Merged contributions](#merged-contributions) · [Numerical methods](#numerical-methods) · [Systems and control](#systems-and-control) · [Linear algebra](#linear-algebra) · [Optimization](#optimization) · [Fourier analysis](#fourier-analysis) · [Standards reviews](#standards-reviews)
+
+## Merged contributions
+
+PR merged into main · AI-assisted
+
+| 2027 | Title | Merge |
+| :--- | :--- | :--- |
+| 01.01 | [characterize unreduced Hessenberg forms by Krylov rank](https://github.com/TauCetiProject/TauCeti/pull/71533 "Pull request · feat: characterize unreduced Hessenberg forms by Krylov rank") | [#71533](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166 "Merge") |
 
 ## Numerical methods
 

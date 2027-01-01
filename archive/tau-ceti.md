@@ -2,9 +2,17 @@
 
 # Tau Ceti
 
-34 项合入 · 1 份审校 · 日期按 UTC 记录
+35 项合入 · 1 份审校 · 日期按 UTC 记录
 
-[数值计算](#数值计算) · [系统与控制](#系统与控制) · [线性代数](#线性代数) · [优化](#优化) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+[合入记录](#合入记录) · [数值计算](#数值计算) · [系统与控制](#系统与控制) · [线性代数](#线性代数) · [优化](#优化) · [傅里叶分析](#傅里叶分析) · [标准审校](#标准审校)
+
+## 合入记录
+
+PR 已合入主分支 · AI 辅助
+
+| 2027 | 题目 | 合入 |
+| :--- | :--- | :--- |
+| 01.01 | [characterize unreduced Hessenberg forms by Krylov rank](https://github.com/TauCetiProject/TauCeti/pull/71533 "PR · feat: characterize unreduced Hessenberg forms by Krylov rank") | [#71533](https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166 "合入记录") |
 
 ## 数值计算
 

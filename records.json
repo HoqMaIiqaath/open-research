@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71533#issuecomment-8274518166",
+    "id": "tau-pr:71533",
+    "model": "AI 辅助",
+    "status": "PR 已合入主分支",
+    "title": "feat: characterize unreduced Hessenberg forms by Krylov rank",
+    "url": "https://github.com/TauCetiProject/TauCeti/pull/71533"
+  },
+  {
     "date": "2026-12-31",
     "evidence": "https://github.com/TauCetiProject/TauCeti/pull/71874#issuecomment-8247144158",
     "id": "tau-pr:71874",
